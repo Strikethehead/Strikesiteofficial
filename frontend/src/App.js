@@ -38,6 +38,9 @@ const csfCalendarImage = "https://customer-assets-4nw71qhi.emergentagent.net/job
 
 const livePerformances = [
   { year: "2026", event: "DJ E SPEAKER UFFICIALE CSF CARMAGNOLA QUEEN CAR - STADIO COMUNALE - ELENCO DATE", location: "Carmagnola", hasImage: true },
+  { year: "2026", date: "22 Novembre", event: "Aiko's Birthday Jam - DA GIAU", location: "Torino" },
+  { year: "2026", date: "14-15 Novembre", event: "53RD Universal Zulu Nation Anniversary + 30th Anniversary Fightin Soul - Notorius + Sporting Dora", location: "Torino" },
+  { year: "2026", date: "27 Settembre", event: "STRIKE THE HEAD DJ SET - ANTEFORA", location: "Pralormo" },
   { year: "2026", date: "26 Settembre", event: "STRIKE THE HEAD DJ SET - festa privata", location: "Carmagnola" },
   { year: "2026", date: "19 Settembre", event: "Live showcase - IO STO CON VALE - evento benefico Fibrosi Cistica - Lavanderie a Vapore", location: "Collegno" },
   { year: "2026", date: "13 Settembre", event: "BUSCA COMICS - con VIDEOGAMES GENERATION", location: "Busca" },
