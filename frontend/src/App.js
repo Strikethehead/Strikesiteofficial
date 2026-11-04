@@ -279,7 +279,7 @@ const Navbar = () => {
             <Music2 size={18} />
           </a>
           <a href="https://zulunationitalia.blogspot.com/" target="_blank" rel="noopener noreferrer" data-testid="nav-zulu">
-            <img src="https://customer-assets.emergentagent.com/job_beat-maker-75/artifacts/6x4jzaon_LOGO%20%20ZULU%20NATION%20ITALIA.png" alt="Zulu Nation Italia" className="h-20 md:h-24" />
+            <img src="https://customer-assets.emergentagent.com/job_beat-maker-75/artifacts/6x4jzaon_LOGO%20%20ZULU%20NATION%20ITALIA.png" alt="Zulu Nation Italia" className="h-12 w-12 md:h-20 md:w-20 object-contain" />
           </a>
         </div>
       </div>
