@@ -522,7 +522,7 @@ const DiscographySection = () => {
         <div>
           <h3 className="text-sm tracking-[0.2em] uppercase text-[#D4AF37] mb-6">EP</h3>
           <div className="discography-grid" data-testid="eps-grid">
-            <AlbumCard type="EP" year="2020" title="# Strike The Head" artist="Strike The Head" index={0} coverImage="https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/d612e6a0a28d6b44_ChatGPT%20Image%203%20lug%202026%2C%2016_57_58.png" buyUrl="https://elasticstage.com/onedaylab/releases/album" />
+            <AlbumCard type="EP" year="2020" title="#" artist="Strike The Head" index={0} coverImage="https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/d612e6a0a28d6b44_ChatGPT%20Image%203%20lug%202026%2C%2016_57_58.png" buyUrl="https://elasticstage.com/onedaylab/releases/album" />
             <AlbumCard type="EP" year="2014" title="Amare non basta mai" artist="Strike The Head" index={1} coverImage="https://customer-assets.emergentagent.com/job_beat-maker-75/artifacts/ghvrm7f1_amare%20nonbasta.jpg" spotifyUrl="https://open.spotify.com/intl-it/album/2vNiXGvhljni10oCwzT4le" />
             <AlbumCard type="EP" year="2010" title="Disturbi del sonno" artist="Strike The Head" index={2} coverImage="https://customer-assets.emergentagent.com/job_beat-maker-75/artifacts/7ss110iw_distrurbi.jpg" spotifyUrl="https://open.spotify.com/intl-it/album/0jOVJRfNwsM13YQaj7L9mQ" />
           </div>
