@@ -441,7 +441,7 @@ const BioSection = () => {
 };
 
 // Album Card Content Component
-const AlbumCardContent = ({ type, year, title, artist, coverImage, spotifyUrl }) => (
+const AlbumCardContent = ({ type, year, title, artist, coverImage, spotifyUrl, buyUrl }) => (
   <>
     {coverImage && (
       <div className="album-cover mb-4">
@@ -462,22 +462,30 @@ const AlbumCardContent = ({ type, year, title, artist, coverImage, spotifyUrl })
         <span className="tracking-wider uppercase">Ascolta su Spotify</span>
       </div>
     )}
+    {buyUrl && !spotifyUrl && (
+      <div className="mt-3 flex items-center gap-2 text-[#D4AF37] text-sm">
+        <ExternalLink size={14} />
+        <span className="tracking-wider uppercase">Acquista</span>
+      </div>
+    )}
   </>
 );
 
 // Album Card Component
-const AlbumCard = ({ type, year, title, artist, index, coverImage, spotifyUrl }) => {
-  if (spotifyUrl) {
+const AlbumCard = ({ type, year, title, artist, index, coverImage, spotifyUrl, buyUrl }) => {
+  const linkUrl = spotifyUrl || buyUrl;
+  
+  if (linkUrl) {
     return (
       <a 
-        href={spotifyUrl}
+        href={linkUrl}
         target="_blank"
         rel="noopener noreferrer"
         className="album-card animate-fadeInUp block" 
         style={{ animationDelay: `${index * 0.1}s` }}
         data-testid={`album-card-${index}`}
       >
-        <AlbumCardContent type={type} year={year} title={title} artist={artist} coverImage={coverImage} spotifyUrl={spotifyUrl} />
+        <AlbumCardContent type={type} year={year} title={title} artist={artist} coverImage={coverImage} spotifyUrl={spotifyUrl} buyUrl={buyUrl} />
       </a>
     );
   }
@@ -488,7 +496,7 @@ const AlbumCard = ({ type, year, title, artist, index, coverImage, spotifyUrl })
       style={{ animationDelay: `${index * 0.1}s` }}
       data-testid={`album-card-${index}`}
     >
-      <AlbumCardContent type={type} year={year} title={title} artist={artist} coverImage={coverImage} spotifyUrl={spotifyUrl} />
+      <AlbumCardContent type={type} year={year} title={title} artist={artist} coverImage={coverImage} spotifyUrl={spotifyUrl} buyUrl={buyUrl} />
     </div>
   );
 };
@@ -514,8 +522,9 @@ const DiscographySection = () => {
         <div>
           <h3 className="text-sm tracking-[0.2em] uppercase text-[#D4AF37] mb-6">EP</h3>
           <div className="discography-grid" data-testid="eps-grid">
-            <AlbumCard type="EP" year="2014" title="Amare non basta mai" artist="Strike The Head" index={0} coverImage="https://customer-assets.emergentagent.com/job_beat-maker-75/artifacts/ghvrm7f1_amare%20nonbasta.jpg" spotifyUrl="https://open.spotify.com/intl-it/album/2vNiXGvhljni10oCwzT4le" />
-            <AlbumCard type="EP" year="2010" title="Disturbi del sonno" artist="Strike The Head" index={1} coverImage="https://customer-assets.emergentagent.com/job_beat-maker-75/artifacts/7ss110iw_distrurbi.jpg" spotifyUrl="https://open.spotify.com/intl-it/album/0jOVJRfNwsM13YQaj7L9mQ" />
+            <AlbumCard type="EP" year="2020" title="# Strike The Head" artist="Strike The Head" index={0} coverImage="https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/d612e6a0a28d6b44_ChatGPT%20Image%203%20lug%202026%2C%2016_57_58.png" buyUrl="https://elasticstage.com/onedaylab/releases/album" />
+            <AlbumCard type="EP" year="2014" title="Amare non basta mai" artist="Strike The Head" index={1} coverImage="https://customer-assets.emergentagent.com/job_beat-maker-75/artifacts/ghvrm7f1_amare%20nonbasta.jpg" spotifyUrl="https://open.spotify.com/intl-it/album/2vNiXGvhljni10oCwzT4le" />
+            <AlbumCard type="EP" year="2010" title="Disturbi del sonno" artist="Strike The Head" index={2} coverImage="https://customer-assets.emergentagent.com/job_beat-maker-75/artifacts/7ss110iw_distrurbi.jpg" spotifyUrl="https://open.spotify.com/intl-it/album/0jOVJRfNwsM13YQaj7L9mQ" />
           </div>
         </div>
       </div>
