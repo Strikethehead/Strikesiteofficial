@@ -332,15 +332,13 @@ const allVideos = [
   { id: "OWIu6YI6PKc", title: "SOLO PER QUESTO" },
   { id: "Oqrs_e60Bv4", title: "Come Sun Tzu" },
   { id: "8NTZ1YgvJkA", title: "Mr Phormula" },
-  { id: "rZGx5_nYFM0", title: "HRT magazine" },
   { id: "GiVM_d82_CQ", title: "#RULES" },
   { id: "k5VU2Q7AOck", title: "#SCRIVOECANCEL" },
   { id: "Jd8M_jyVVG0", title: "Video 8" },
   { id: "neZvbC2yqnY", title: "Video 9" },
   { id: "hjd9x8Yv2kg", title: "Video 10" },
   { id: "SIdaDt9J5Kw", title: "Video 11" },
-  { id: "p7q-cmht8c4", title: "Video 12" },
-  { id: "M76K2VA63tI", title: "Video 13" }
+  { id: "p7q-cmht8c4", title: "Video 12" }
 ];
 
 const VideoSection = () => {
