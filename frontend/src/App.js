@@ -337,8 +337,7 @@ const allVideos = [
   { id: "Jd8M_jyVVG0", title: "Video 8" },
   { id: "neZvbC2yqnY", title: "Video 9" },
   { id: "hjd9x8Yv2kg", title: "Video 10" },
-  { id: "SIdaDt9J5Kw", title: "Video 11" },
-  { id: "p7q-cmht8c4", title: "Video 12" }
+  { id: "SIdaDt9J5Kw", title: "Video 11" }
 ];
 
 const VideoSection = () => {
