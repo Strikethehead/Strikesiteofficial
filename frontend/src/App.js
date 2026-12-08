@@ -411,7 +411,7 @@ const BioSection = () => {
         <div className="bio-section">
           <div className="bio-image animate-slideInLeft" data-testid="bio-image">
             <img 
-              src="https://customer-assets.emergentagent.com/job_beat-maker-75/artifacts/tv18cl41_photo_2026-01-08_21-58-15.jpg" 
+              src="https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/24e7dd2049062121_strike%20sito.webp" 
               alt="Strike The Head"
             />
           </div>
