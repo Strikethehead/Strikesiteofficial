@@ -31,7 +31,7 @@ const socialYoutube = "https://www.youtube.com/@striketheheadofficial";
 const socialSpotify = "https://open.spotify.com/intl-it/artist/73z0OCKr558bQfMGcA2kIv?si=iKTIsQLTS6yw1cekv_obHw";
 const socialFacebook = "https://www.facebook.com/striketheheadofficial";
 
-const heroImage = "https://customer-assets.emergentagent.com/job_beat-maker-75/artifacts/frvvfz33_strike%20the%20head%20spotify.jpg";
+const heroImage = "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/ba89ff691cf16ea7_Poetrix1.webp";
 
 // CSF Carmagnola Calendar Image
 const csfCalendarImage = "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/5z6tufx9_DJ%20SET%20CSF%20AGGIORNATI%20.jpg";
