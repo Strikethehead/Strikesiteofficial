@@ -134,7 +134,8 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 2rem;
-    max-width: 900px;
+    max-width: 990px;
+    margin: 0 auto;
 }
 
 @media (max-width: 1024px) {
@@ -146,7 +147,7 @@
 @media (max-width: 640px) {
     .discography-grid {
         grid-template-columns: 1fr;
-        max-width: 280px;
+        max-width: 300px;
         margin: 0 auto;
     }
 }
@@ -155,9 +156,10 @@
     position: relative;
     background: var(--surface);
     border: 1px solid rgba(255,255,255,0.05);
-    padding: 1.2rem;
+    padding: 1.3rem;
     transition: border-color 0.3s ease, transform 0.3s ease;
-    max-width: 240px;
+    max-width: 264px;
+    margin: 0 auto;
 }
 
 .album-cover {
