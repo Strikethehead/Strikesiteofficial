@@ -5,11 +5,24 @@ export const collabYears = [
   "2005", "2004", "2003", "2002", "2001"
 ];
 
-// Collaborations by year
+// Collaborations by year with optional cover images
 export const collabItems = {
-  "2026": "Quilo Sa Razza - Come Sun Tzu|Erma - Pluk|JK - Diamante",
-  "2025": "Mr Phormula - Cymraeg Worldwide (Galles)|JK - Astra Aeterna|Hanzo Reiza - Hikki Dojo Freestyle 14",
-  "2024": "JK - Supernovae|Mastafive - Euforia Collabo|Mastafive & Fabio Musta - La prima volta|Zell Dj - Clockworks",
+  "2026": [
+    { title: "Quilo Sa Razza - Come Sun Tzu", cover: "https://i.ytimg.com/vi/Oqrs_e60Bv4/hqdefault.jpg" },
+    { title: "Erma - Pluk", cover: null },
+    { title: "JK - Diamante", cover: null }
+  ],
+  "2025": [
+    { title: "Mr Phormula - Cymraeg Worldwide (Galles)", cover: "https://i.ytimg.com/vi/8NTZ1YgvJkA/hqdefault.jpg" },
+    { title: "JK - Astra Aeterna", cover: null },
+    { title: "Hanzo Reiza - Hikki Dojo Freestyle 14", cover: null }
+  ],
+  "2024": [
+    { title: "JK - Supernovae", cover: null },
+    { title: "Mastafive - Euforia Collabo", cover: null },
+    { title: "Mastafive & Fabio Musta - La prima volta", cover: null },
+    { title: "Zell Dj - Clockworks", cover: null }
+  ],
   "2023": "Simmy Summer - Chaos|Zell Dj - Serious",
   "2022": "Stritti - Strittmatazz",
   "2021": "Summer Vibes vol.2 B.M. records|Stritti - Fantasy",
@@ -34,5 +47,14 @@ export const collabItems = {
 };
 
 export function getCollabItems(year) {
-  return collabItems[year] ? collabItems[year].split("|") : [];
+  const data = collabItems[year];
+  if (!data) return [];
+  
+  // If it's already an array of objects, return it
+  if (Array.isArray(data)) {
+    return data;
+  }
+  
+  // If it's a string, convert to array of objects without covers
+  return data.split("|").map(title => ({ title, cover: null }));
 }
