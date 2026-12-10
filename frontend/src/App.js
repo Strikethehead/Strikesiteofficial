@@ -339,7 +339,7 @@ const NewAlbumSection = () => {
       <div className="container">
         <div className="text-center mb-8">
           <p className="text-[#D4AF37] text-sm tracking-[0.3em] uppercase mb-2 animate-fadeInUp">Nuovo Album</p>
-          <h2 className="font-heading text-4xl md:text-5xl uppercase tracking-wider animate-fadeInUp">In Uscita 18 Dicembre</h2>
+          <h2 className="font-heading text-4xl md:text-5xl uppercase tracking-wider animate-fadeInUp">In Uscita Il 18 Dicembre</h2>
         </div>
         
         <div className="flex flex-col items-center">
