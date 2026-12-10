@@ -5,24 +5,11 @@ export const collabYears = [
   "2005", "2004", "2003", "2002", "2001"
 ];
 
-// Collaborations by year with optional cover images
+// Collaborations by year
 export const collabItems = {
-  "2026": [
-    { title: "Quilo Sa Razza - Come Sun Tzu", cover: "https://i.ytimg.com/vi/Oqrs_e60Bv4/hqdefault.jpg" },
-    { title: "Erma - Pluk", cover: null },
-    { title: "JK - Diamante", cover: null }
-  ],
-  "2025": [
-    { title: "Mr Phormula - Cymraeg Worldwide (Galles)", cover: "https://i.ytimg.com/vi/8NTZ1YgvJkA/hqdefault.jpg" },
-    { title: "JK - Astra Aeterna", cover: null },
-    { title: "Hanzo Reiza - Hikki Dojo Freestyle 14", cover: null }
-  ],
-  "2024": [
-    { title: "JK - Supernovae", cover: null },
-    { title: "Mastafive - Euforia Collabo", cover: null },
-    { title: "Mastafive & Fabio Musta - La prima volta", cover: null },
-    { title: "Zell Dj - Clockworks", cover: null }
-  ],
+  "2026": "Quilo Sa Razza - Come Sun Tzu|Erma - Pluk|JK - Diamante",
+  "2025": "Mr Phormula - Cymraeg Worldwide (Galles)|JK - Astra Aeterna|Hanzo Reiza - Hikki Dojo Freestyle 14",
+  "2024": "JK - Supernovae|Mastafive - Euforia Collabo|Mastafive & Fabio Musta - La prima volta|Zell Dj - Clockworks",
   "2023": "Simmy Summer - Chaos|Zell Dj - Serious",
   "2022": "Stritti - Strittmatazz",
   "2021": "Summer Vibes vol.2 B.M. records|Stritti - Fantasy",
@@ -46,15 +33,32 @@ export const collabItems = {
   "2001": "Supervirzi Corporation - Zona Stretta"
 };
 
+const collabCovers = {
+  "Quilo Sa Razza - Come Sun Tzu": "https://i.ytimg.com/vi/Oqrs_e60Bv4/hqdefault.jpg",
+  "Erma - Pluk": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020991fbf86368715cbe15fc51",
+  "JK - Diamante": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0287796b37a1b691c2dad64e98",
+  "Mr Phormula - Cymraeg Worldwide (Galles)": "https://i.ytimg.com/vi/8NTZ1YgvJkA/hqdefault.jpg",
+  "JK - Astra Aeterna": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02029fc8cfc48f5f6722f5738b",
+  "JK - Supernovae": "https://cdn-images.dzcdn.net/images/cover/93a4f3fefc5fb98a1b9f4b516a384648/250x250-000000-80-0-0.jpg",
+  "Mastafive - Euforia Collabo": "https://cdn-images.dzcdn.net/images/cover/fc163c22b8f79c18dbdfb7ab785c4df2/250x250-000000-80-0-0.jpg",
+  "Zell Dj - Clockworks": "https://cdn-images.dzcdn.net/images/cover/86141479b4034a56da8a2cedf833b255/250x250-000000-80-0-0.jpg",
+  "Zell Dj - Serious": "https://cdn-images.dzcdn.net/images/cover/d27c248594e559eca34aad1746a19b02/250x250-000000-80-0-0.jpg",
+  "Stritti - Strittmatazz": "https://cdn-images.dzcdn.net/images/cover/0d643a53138ff1c5bbf158860c5a6fe3/250x250-000000-80-0-0.jpg",
+  "Stritti - RiRappresento": "https://cdn-images.dzcdn.net/images/cover/4213aa3950d6bc1e65f2087e1c9fef0b/250x250-000000-80-0-0.jpg",
+  "Mr Phormula - LLWYBRAU (Wales)": "https://cdn-images.dzcdn.net/images/cover/7b1ea2449402d575d3e6af3fd095a5b9/250x250-000000-80-0-0.jpg",
+  "Lil bac - L invisibile": "https://cdn-images.dzcdn.net/images/cover/4f4200a817667d01c7060afe676a8ef2/250x250-000000-80-0-0.jpg",
+  "San E - The Boy Who Cried Wolf (South Korea)": "https://cdn-images.dzcdn.net/images/cover/67a559bb9b68771148a8661ba07941ff/250x250-000000-80-0-0.jpg",
+  "Jap & Paggio - HipHopcrisia": "https://cdn-images.dzcdn.net/images/cover/3e92079dc7b33a50a93786c9f7de5076/250x250-000000-80-0-0.jpg",
+  "Erma - KUMI": "https://cdn-images.dzcdn.net/images/cover/3ff2feea96f2ffbc163b02f5b901b8a9/250x250-000000-80-0-0.jpg",
+  "Erma - Regnum Sardiniae": "https://cdn-images.dzcdn.net/images/cover/c5983a18405622bdb224ccfac81ea3ef/250x250-000000-80-0-0.jpg",
+  "Erma - Ermatico": "https://cdn-images.dzcdn.net/images/cover/bed39c78f0ff590dac012462da82b78f/250x250-000000-80-0-0.jpg",
+  "Mastafive - Dammi un beat": "https://cdn-images.dzcdn.net/images/cover/5e119651e72ed784c128da13e1733464/250x250-000000-80-0-0.jpg",
+  "Erma - Ermageddon": "https://cdn-images.dzcdn.net/images/cover/438acaa22d76dd55f0325f72d04b8257/250x250-000000-80-0-0.jpg",
+  "Kalafro Sound Power - Bergamotto Showcase": "https://cdn-images.dzcdn.net/images/cover/646a3c6ea541c8eb961c53253df0f9ac/250x250-000000-80-0-0.jpg",
+};
+
 export function getCollabItems(year) {
   const data = collabItems[year];
   if (!data) return [];
-  
-  // If it's already an array of objects, return it
-  if (Array.isArray(data)) {
-    return data;
-  }
-  
-  // If it's a string, convert to array of objects without covers
-  return data.split("|").map(title => ({ title, cover: null }));
+  return data.split("|").map(title => ({ title, cover: collabCovers[title] || null }));
 }

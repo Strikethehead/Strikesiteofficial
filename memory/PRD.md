@@ -75,3 +75,6 @@ Sito promozionale per artista Hip-Hop "Strike The Head" con video YouTube in hom
 ## Next Tasks
 1. Esportazione su GitHub per deploy gratuito su Vercel/Netlify
 2. Aggiungere meta tags SEO per social sharing
+
+## 2026-12-10 - FEAT covers
+- Added 21 verified cover thumbnails to FEAT (Spotify oEmbed, Deezer API, YouTube thumbs) via `collabCovers` map in collaborationsData.js; unmatched entries stay text-only.
