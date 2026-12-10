@@ -620,8 +620,10 @@ const LiveSection = () => {
     const yearNum = parseInt(perf.year);
     let groupKey;
     
-    if (yearNum >= 2021) {
-      groupKey = perf.year; // Keep individual years for 2021+
+    if (yearNum >= 2026) {
+      groupKey = perf.year; // Keep individual years for 2026+
+    } else if (yearNum >= 2021 && yearNum <= 2025) {
+      groupKey = "2021-2025";
     } else if (yearNum >= 2010 && yearNum <= 2020) {
       groupKey = "2010-2020";
     } else if (yearNum >= 1999 && yearNum <= 2009) {
@@ -639,7 +641,7 @@ const LiveSection = () => {
   const years = Object.keys(groupedPerformances).sort((a, b) => {
     const getFirstYear = (key) => {
       if (key.includes('-')) {
-        return parseInt(key.split('-')[1]); // Get the end year for ranges (2020, 2009)
+        return parseInt(key.split('-')[1]); // Get the end year for ranges (2025, 2020, 2009)
       }
       return parseInt(key);
     };
