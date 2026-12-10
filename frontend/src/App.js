@@ -329,6 +329,59 @@ const HeroSection = () => {
   );
 };
 
+// New Album Section - POETRIX
+const NewAlbumSection = () => {
+  const albumCover = "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/5a5e656156876c59_COVER_ALBUM.webp";
+  const pressKitUrl = "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/ce936af3a909d9c8_PRESS_KIT_MULTILANGUAGE.zip";
+
+  return (
+    <section id="new-album" className="section py-20" style={{ background: "linear-gradient(180deg, #0A0A0A 0%, #1a1a1a 50%, #0A0A0A 100%)" }} data-testid="new-album-section">
+      <div className="container">
+        <div className="text-center mb-8">
+          <p className="text-[#D4AF37] text-sm tracking-[0.3em] uppercase mb-2 animate-fadeInUp">Nuovo Album</p>
+          <h2 className="font-heading text-4xl md:text-5xl uppercase tracking-wider animate-fadeInUp">In Uscita 18 Dicembre</h2>
+        </div>
+        
+        <div className="flex flex-col items-center">
+          {/* Album Cover */}
+          <div className="max-w-md mx-auto mb-8 animate-fadeInUp">
+            <img 
+              src={albumCover} 
+              alt="POETRIX - CoolKitz & Strike The Head" 
+              className="w-full aspect-square object-cover border-4 border-[#D4AF37]/30 shadow-2xl hover:border-[#D4AF37] transition-all duration-500 hover:scale-105"
+              data-testid="new-album-cover"
+            />
+          </div>
+          
+          {/* Album Info */}
+          <div className="text-center mb-8">
+            <h3 className="font-heading text-3xl md:text-4xl uppercase tracking-wider text-[#D4AF37] mb-2">POETRIX</h3>
+            <p className="text-zinc-400 text-lg tracking-widest uppercase">CoolKitz & Strike The Head</p>
+          </div>
+          
+          {/* Press Kit Download */}
+          <div className="text-center">
+            <p className="text-sm tracking-[0.2em] uppercase text-zinc-500 mb-4">Multilanguage Press-Kit Download</p>
+            <a 
+              href={pressKitUrl}
+              download="PRESS_KIT_MULTILANGUAGE.zip"
+              className="inline-flex items-center gap-4 px-8 py-4 bg-[#D4AF37] text-black font-bold tracking-wider uppercase hover:bg-white transition-colors duration-300"
+              data-testid="press-kit-download"
+            >
+              <span className="text-2xl">🇮🇹</span>
+              <span className="text-2xl">🇬🇧</span>
+              <span className="text-2xl">🇪🇸</span>
+              <span className="text-2xl">🇫🇷</span>
+              <span className="text-2xl">🇯🇵</span>
+              <span className="ml-2">Download Press-Kit</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
 // Video Section
 const allVideos = [
   { id: "4cwdmZ2DHP0", title: "Video Principale" },
@@ -825,6 +878,7 @@ function App() {
       <div className="grain-overlay" />
       <Navbar />
       <HeroSection />
+      <NewAlbumSection />
       <VideoSection />
       <BioSection />
       <DiscographySection />
