@@ -684,9 +684,16 @@ const LiveSection = () => {
 
         <div className="mt-12 p-6 border border-[#D4AF37]/30 bg-[#D4AF37]/5">
           <p className="text-sm tracking-widest uppercase text-[#D4AF37] mb-2">Booking & Collaborazioni</p>
-          <p className="text-zinc-400">
-            Per richieste di booking, interviste o collaborazioni, contattare attraverso i social media ufficiali.
+          <p className="text-zinc-400 mb-3">
+            Per richieste di booking, interviste o collaborazioni:
           </p>
+          <a 
+            href="mailto:strikethehead@gmail.com" 
+            className="inline-flex items-center gap-2 text-[#D4AF37] hover:text-white transition-colors duration-300 font-bold"
+          >
+            <span>📧</span>
+            <span>strikethehead@gmail.com</span>
+          </a>
         </div>
       </div>
 
