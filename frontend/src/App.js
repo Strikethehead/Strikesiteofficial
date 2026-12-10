@@ -37,6 +37,14 @@ const heroImage = "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a6
 const csfCalendarImage = "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/5z6tufx9_DJ%20SET%20CSF%20AGGIORNATI%20.jpg";
 
 const livePerformances = [
+  { year: "2027", date: "25 Aprile", event: "CSF-Pro Villafranca - DJ e Speaker Ufficiale CSF Carmagnola - Stadio Comunale", location: "Carmagnola" },
+  { year: "2027", date: "11 Aprile", event: "CSF-Cuneo - DJ e Speaker Ufficiale CSF Carmagnola - Stadio Comunale", location: "Carmagnola" },
+  { year: "2027", date: "14 Marzo", event: "CSF-Vanchiglia - DJ e Speaker Ufficiale CSF Carmagnola - Stadio Comunale", location: "Carmagnola" },
+  { year: "2027", date: "7 Marzo", event: "CSF-Spartak - DJ e Speaker Ufficiale CSF Carmagnola - Stadio Comunale", location: "Carmagnola" },
+  { year: "2027", date: "21 Febbraio", event: "CSF-Albese - DJ e Speaker Ufficiale CSF Carmagnola - Stadio Comunale", location: "Carmagnola" },
+  { year: "2027", date: "7 Febbraio", event: "CSF-Pro Dronero - DJ e Speaker Ufficiale CSF Carmagnola - Stadio Comunale", location: "Carmagnola" },
+  { year: "2027", date: "24 Gennaio", event: "CSF-G. Centallo - DJ e Speaker Ufficiale CSF Carmagnola - Stadio Comunale", location: "Carmagnola" },
+  { year: "2027", date: "10 Gennaio", event: "CSF-Monregale - DJ e Speaker Ufficiale CSF Carmagnola - Stadio Comunale", location: "Carmagnola" },
   { year: "2026", event: "DJ E SPEAKER UFFICIALE CSF CARMAGNOLA QUEEN CAR - STADIO COMUNALE - ELENCO DATE", location: "Carmagnola", hasImage: true },
   { year: "2026", date: "22 Novembre", event: "Aiko's Birthday Jam - DA GIAU", location: "Torino" },
   { year: "2026", date: "14-15 Novembre", event: "53RD Universal Zulu Nation Anniversary + 30th Anniversary Fightin Soul - Notorius + Sporting Dora", location: "Torino" },
