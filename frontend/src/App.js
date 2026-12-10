@@ -617,12 +617,34 @@ const LiveSection = () => {
 
   // Group performances by year (memoized calculation)
   const groupedPerformances = livePerformances.reduce((acc, perf) => {
-    if (!acc[perf.year]) acc[perf.year] = [];
-    acc[perf.year].push(perf);
+    const yearNum = parseInt(perf.year);
+    let groupKey;
+    
+    if (yearNum >= 2021) {
+      groupKey = perf.year; // Keep individual years for 2021+
+    } else if (yearNum >= 2010 && yearNum <= 2020) {
+      groupKey = "2010-2020";
+    } else if (yearNum >= 1999 && yearNum <= 2009) {
+      groupKey = "1999-2009";
+    } else {
+      groupKey = perf.year;
+    }
+    
+    if (!acc[groupKey]) acc[groupKey] = [];
+    acc[groupKey].push(perf);
     return acc;
   }, {});
 
-  const years = Object.keys(groupedPerformances).sort((a, b) => b - a);
+  // Custom sort to handle year ranges
+  const years = Object.keys(groupedPerformances).sort((a, b) => {
+    const getFirstYear = (key) => {
+      if (key.includes('-')) {
+        return parseInt(key.split('-')[1]); // Get the end year for ranges (2020, 2009)
+      }
+      return parseInt(key);
+    };
+    return getFirstYear(b) - getFirstYear(a);
+  });
 
   const handleYearToggle = (year) => {
     setExpandedYear(expandedYear === year ? null : year);
