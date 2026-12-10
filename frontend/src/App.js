@@ -278,8 +278,8 @@ const Navbar = () => {
           <a href={socialSpotify} target="_blank" rel="noopener noreferrer" className="social-link w-10 h-10" data-testid="nav-spotify">
             <Music2 size={18} />
           </a>
-          <a href="https://coolkitz.it/" target="_blank" rel="noopener noreferrer" className="text-sm tracking-widest uppercase text-[#D4AF37] hover:text-white transition-colors duration-300 font-bold" data-testid="nav-coolkitz">
-            Coolkitz
+          <a href="https://coolkitz.it/" target="_blank" rel="noopener noreferrer" data-testid="nav-coolkitz">
+            <img src="https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/d12314f9a523b53f_coolkitz.png" alt="Coolkitz" className="h-6 md:h-8 object-contain" />
           </a>
           <a href="https://www.zulunation.it/" target="_blank" rel="noopener noreferrer" data-testid="nav-zulu">
             <img src="https://customer-assets.emergentagent.com/job_beat-maker-75/artifacts/6x4jzaon_LOGO%20%20ZULU%20NATION%20ITALIA.png" alt="Zulu Nation Italia" className="h-12 w-12 md:h-20 md:w-20 object-contain" />
