@@ -60,54 +60,61 @@ export const EventItemWithImage = ({ perf, year, index, onClick }) => (
 );
 
 // Event Item Component (regular)
-export const EventItem = ({ perf, year, index }) => (
+export const EventItem = ({ perf, year, index, isGroupedRange }) => (
   <div 
     key={`${year}-${perf.event}-${perf.location}-${index}`} 
     className="flex flex-col md:flex-row md:items-center gap-1 md:gap-4 pl-4 border-l border-[#D4AF37]/30 py-2"
   >
-    {perf.date && (
+    {perf.date ? (
       <span className="text-[#D4AF37] text-sm font-bold min-w-[100px] md:min-w-[120px]">{perf.date}</span>
-    )}
+    ) : isGroupedRange && perf.year ? (
+      <span className="text-[#D4AF37] text-sm font-bold min-w-[100px] md:min-w-[120px]">{perf.year}</span>
+    ) : null}
     <span className="font-heading text-lg uppercase flex-1">{perf.event}</span>
     <span className="text-zinc-500 text-sm tracking-widest uppercase">{perf.location}</span>
   </div>
 );
 
 // Year Accordion Component
-export const YearAccordion = ({ year, events, isExpanded, onToggle, onEventClick }) => (
-  <div className="border border-white/5 hover:border-[#D4AF37]/30 transition-colors duration-300">
-    <button
-      onClick={onToggle}
-      className="w-full flex items-center justify-between p-4 text-left"
-      data-testid={`live-year-${year}`}
-    >
-      <span className="text-[#D4AF37] font-bold text-xl">{year}</span>
-      <span className="text-zinc-500 text-sm">{events.length} {events.length === 1 ? 'evento' : 'eventi'}</span>
-    </button>
-    {isExpanded && (
-      <div className="px-4 pb-4 space-y-2">
-        {events.map((perf, index) => (
-          perf.hasImage ? (
-            <EventItemWithImage 
-              key={`${year}-${perf.event}-${index}`}
-              perf={perf} 
-              year={year} 
-              index={index} 
-              onClick={onEventClick} 
-            />
-          ) : (
-            <EventItem 
-              key={`${year}-${perf.event}-${index}`}
-              perf={perf} 
-              year={year} 
-              index={index} 
-            />
-          )
-        ))}
-      </div>
-    )}
-  </div>
-);
+export const YearAccordion = ({ year, events, isExpanded, onToggle, onEventClick }) => {
+  const isGroupedRange = year.includes('-');
+  
+  return (
+    <div className="border border-white/5 hover:border-[#D4AF37]/30 transition-colors duration-300">
+      <button
+        onClick={onToggle}
+        className="w-full flex items-center justify-between p-4 text-left"
+        data-testid={`live-year-${year}`}
+      >
+        <span className="text-[#D4AF37] font-bold text-xl">{year}</span>
+        <span className="text-zinc-500 text-sm">{events.length} {events.length === 1 ? 'evento' : 'eventi'}</span>
+      </button>
+      {isExpanded && (
+        <div className="px-4 pb-4 space-y-2">
+          {events.map((perf, index) => (
+            perf.hasImage ? (
+              <EventItemWithImage 
+                key={`${year}-${perf.event}-${index}`}
+                perf={perf} 
+                year={year} 
+                index={index} 
+                onClick={onEventClick} 
+              />
+            ) : (
+              <EventItem 
+                key={`${year}-${perf.event}-${index}`}
+                perf={perf} 
+                year={year} 
+                index={index}
+                isGroupedRange={isGroupedRange}
+              />
+            )
+          ))}
+        </div>
+      )}
+    </div>
+  );
+};
 
 // CSF Calendar Modal Component
 export const CsfCalendarModal = ({ isOpen, onClose, imageUrl }) => {
