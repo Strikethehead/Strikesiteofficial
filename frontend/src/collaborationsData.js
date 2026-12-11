@@ -34,6 +34,7 @@ export const collabItems = {
 };
 
 const collabCovers = {
+  "Simmy Summer - Chaos": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d62045eed5af07331705df0f",
   "Mastafive & Fabio Musta - La prima scelta": "https://i0.wp.com/www.rapmaniacz.com/wp-content/uploads/2024/01/MastafiveFabioMustaOyosheStrikeTheHeadKenziePrimascelta.jpg?fit=500%2C500&ssl=1",
   "Hanzo Reiza - Hikki Dojo Freestyle 14": "https://i0.wp.com/www.rapmaniacz.com/wp-content/uploads/2025/03/HanzoReizaStrikeTheHeadHikkiDojofreestyle14.jpg?resize=300%2C300&ssl=1",
   "Radio Rade & Dj Spark - Il Progetto Brunovic": "https://i.discogs.com/qxjGW-DO-jIUyhirdhh5iJEPMBM0HUHkpAz6p2PZDjg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0Nzky/ODQtMTM5NDQxMTE5/Ni0xNzI5LmpwZWc.jpeg",
