@@ -34,6 +34,7 @@ export const collabItems = {
 };
 
 const collabCovers = {
+  "4MYPEOPLE vol.1 WeGotFlava": "https://i.discogs.com/Do9BRixicxy8Vy-Zxm1yxmUTS2xHKLJ-rW_HhbdZsBQ/rs:fit/g:sm/q:90/h:390/w:390/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMTE5/NzktMTQzMTYzOTc0/MS0zNTgwLmpwZWc.jpeg",
   "Rico - HERTZMUSIC": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/c95a517da50e4203_Screenshot%202026-12-11%20231812.png",
   "Pat - RapDiecicento": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/ccec755c2ca03141_Screenshot%202026-12-11%20231337.png",
   "Keep it Real - Fallo Realmente vol.1": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/abe0c12ac4844247_images%20%281%29.jpg",
