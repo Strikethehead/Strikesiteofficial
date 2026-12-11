@@ -34,6 +34,7 @@ export const collabItems = {
 };
 
 const collabCovers = {
+  "Dj Seby - Blackzone Mixtape vol.6": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/41c733cd56ec4a63_Screenshot%202026-12-11%20235056.png",
   "Dj Frankie O - Insoliti Inediti": "https://i.discogs.com/UeYiGu4ML-_kD7lAknp8_o4Aj1xLnqB4MoubqIq69GQ/rs:fit/g:sm/q:40/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5MTQz/OTUtMTQ1MTU1NTk2/Ni03NzQ5LmpwZWc.jpeg",
   "Mas.T - Rap Games": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/a2fc44f36d7c117d_ab67616d00001e02f80c48d04a588d2ba4aaa38b.jpg",
   "Dhiram Records - Street Tape vol.1": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/41989663897f78cd_artworks-000019828844-2hiwtw-t1080x1080.jpg",
