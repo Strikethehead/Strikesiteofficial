@@ -9,7 +9,7 @@ export const collabYears = [
 export const collabItems = {
   "2026": "Quilo Sa Razza - Come Sun Tzu|Erma - Pluk|JK - Diamante",
   "2025": "Mr Phormula - Cymraeg Worldwide (Galles)|JK - Astra Aeterna|Hanzo Reiza - Hikki Dojo Freestyle 14",
-  "2024": "JK - Supernovae|Mastafive - Euforia Collabo|Mastafive & Fabio Musta - La prima volta|Zell Dj - Clockworks",
+  "2024": "JK - Supernovae|Mastafive - Euforia Collabo|Mastafive & Fabio Musta - La prima scelta|Zell Dj - Clockworks",
   "2023": "Simmy Summer - Chaos|Zell Dj - Serious",
   "2022": "Stritti - Strittmatazz",
   "2021": "Summer Vibes vol.2 B.M. records|Stritti - Fantasy",
@@ -34,6 +34,7 @@ export const collabItems = {
 };
 
 const collabCovers = {
+  "Mastafive & Fabio Musta - La prima scelta": "https://i0.wp.com/www.rapmaniacz.com/wp-content/uploads/2024/01/MastafiveFabioMustaOyosheStrikeTheHeadKenziePrimascelta.jpg?fit=500%2C500&ssl=1",
   "Hanzo Reiza - Hikki Dojo Freestyle 14": "https://i0.wp.com/www.rapmaniacz.com/wp-content/uploads/2025/03/HanzoReizaStrikeTheHeadHikkiDojofreestyle14.jpg?resize=300%2C300&ssl=1",
   "Radio Rade & Dj Spark - Il Progetto Brunovic": "https://i.discogs.com/qxjGW-DO-jIUyhirdhh5iJEPMBM0HUHkpAz6p2PZDjg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0Nzky/ODQtMTM5NDQxMTE5/Ni0xNzI5LmpwZWc.jpeg",
   "Sparadust - Boom Balcanic Bap": "https://i.discogs.com/kPAtkB4TI0-a5tc3U8Oqp-Vd7e1bA1SOw30EB2CMzY0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1OTQx/NDEtMTQ1ODkzNDc3/NC02ODEzLmpwZWc.jpeg",
