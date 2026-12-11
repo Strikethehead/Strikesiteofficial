@@ -54,7 +54,7 @@ const collabCovers = {
   "Kabin - CHECKPOINT (Hungary)": "https://i.discogs.com/GQdKCCYteBTv7EIdQlf92DK0Jvg5bRkyztm1UnWrWsU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzNzI5/MDktMTQ3OTQ0MTE2/Ni0zNDYwLmpwZWc.jpeg",
   "HipHopisHipHop": "https://i.discogs.com/-s3REpTFdHHeiLSXr8fQDNhhO7K5PYr7iYyDP2mh9_A/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTM4/MDg2LTE3Mzc3MzAw/NzYtMjE4My5qcGVn.jpeg",
   "eMCeeM - International Hip Hop (Poland)": "https://i.discogs.com/2J6hZPt33QZNRkzEaSggvRKTjOqU_dRbDnT0IQ3U5PM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTM4/NTQ1LTE3Mzc3MzMz/OTYtNzYxNS5qcGVn.jpeg",
-  "Music & Movie compilation SkyTv": "https://i.discogs.com/d0iazOJweJlDSsXoqgy8-b8K4P5YmrFJk_uATbtwDEc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MzM0/MTYtMTM5NTgzNDYx/Ny00MDc2LmpwZWc.jpeg",
+  "Music & Movie compilation SkyTv": "https://www.goodymusic.it/public/foto_articoli/1997-music-and-movie-compilation-s.jpg",
   "Sampler03 DaBombMagazine": "https://i.discogs.com/1TShTLm6nfc-zBBA_FmVxz2MRe9-0RY4588YfYTf0Cc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjkx/MzYtMTQ1ODE2NzIw/Ni05MTg5LmpwZWc.jpeg",
   "Hip Hop United (Nederland)": "https://i.discogs.com/jwn8lk9fSFme6HfxSQKhKq9jrPMDN99CDaeN4SeQUhY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTc4/MjU3LTE1NTAyMjMx/MDYtMTYxMS5qcGVn.jpeg",
   "Quality Bastard - Cap Tost Mixtape": "https://i.discogs.com/vx8Mlo0WchHD0vQOQM_qEd7VTFjV7kv9WeqlM_w_kMc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTk2/ODkwLTE2NzcxNTA1/OTQtMTUxOS5qcGVn.jpeg",
