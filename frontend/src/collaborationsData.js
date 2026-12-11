@@ -34,6 +34,7 @@ export const collabItems = {
 };
 
 const collabCovers = {
+  "Supervirzi Corporation - Zona Stretta": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/e02adea5fb6c5a4a_zonastretta.png",
   "Rikom Carnera - Il suono della campana": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/2f2645c767d1d788_Screenshot%202026-12-12%20001537.png",
   "Ruido & Fame126 - Zero Cloni Mixtape vol.1": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/c3a98c86eae5ff52_Screenshot%202026-12-12%20001411.png",
   "DragWan - Colpiscimi ep": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/fa4657c8f4ce9bf1_Screenshot%202026-12-12%20001314.png",
