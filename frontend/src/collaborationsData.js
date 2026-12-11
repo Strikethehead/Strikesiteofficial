@@ -34,6 +34,20 @@ export const collabItems = {
 };
 
 const collabCovers = {
+  "Radio Rade & Dj Spark - Il Progetto Brunovic": "https://i.discogs.com/qxjGW-DO-jIUyhirdhh5iJEPMBM0HUHkpAz6p2PZDjg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0Nzky/ODQtMTM5NDQxMTE5/Ni0xNzI5LmpwZWc.jpeg",
+  "Sparadust - Boom Balcanic Bap": "https://i.discogs.com/kPAtkB4TI0-a5tc3U8Oqp-Vd7e1bA1SOw30EB2CMzY0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1OTQx/NDEtMTQ1ODkzNDc3/NC02ODEzLmpwZWc.jpeg",
+  "Stritti - HipHopCorn": "https://i.discogs.com/B2mxtT90zkK0rf_8F-Zd9AsjjsiDCpUwp5uFeYbzi3Q/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxMTYy/OTYtMTQ1NTQ0OTg1/OS02NDYxLmpwZWc.jpeg",
+  "Rand Slam - Rimajinasi (Indonesia)": "https://i.discogs.com/SlAGIFWyBVuN6DRo__VeQenkIN72WJ-H-U9f-NdZ4jM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NTcw/NTE5LTE3NDU3NTky/MTItNTM3NC5qcGVn.jpeg",
+  "Manifesto - Seriamente": "https://i.discogs.com/zSg2a8xUZlsGrq1SHjmTvXOEIH-wrmlrDJdR7Wkczac/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNzUy/NDQtMTQxMjk0OTI4/OC03NTIxLmpwZWc.jpeg",
+  "Kabin - CHECKPOINT (Hungary)": "https://i.discogs.com/GQdKCCYteBTv7EIdQlf92DK0Jvg5bRkyztm1UnWrWsU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzNzI5/MDktMTQ3OTQ0MTE2/Ni0zNDYwLmpwZWc.jpeg",
+  "HipHopisHipHop": "https://i.discogs.com/-s3REpTFdHHeiLSXr8fQDNhhO7K5PYr7iYyDP2mh9_A/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTM4/MDg2LTE3Mzc3MzAw/NzYtMjE4My5qcGVn.jpeg",
+  "eMCeeM - International Hip Hop (Poland)": "https://i.discogs.com/2J6hZPt33QZNRkzEaSggvRKTjOqU_dRbDnT0IQ3U5PM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTM4/NTQ1LTE3Mzc3MzMz/OTYtNzYxNS5qcGVn.jpeg",
+  "Music & Movie compilation SkyTv": "https://i.discogs.com/d0iazOJweJlDSsXoqgy8-b8K4P5YmrFJk_uATbtwDEc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MzM0/MTYtMTM5NTgzNDYx/Ny00MDc2LmpwZWc.jpeg",
+  "Sampler03 DaBombMagazine": "https://i.discogs.com/1TShTLm6nfc-zBBA_FmVxz2MRe9-0RY4588YfYTf0Cc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjkx/MzYtMTQ1ODE2NzIw/Ni05MTg5LmpwZWc.jpeg",
+  "Hip Hop United (Nederland)": "https://i.discogs.com/jwn8lk9fSFme6HfxSQKhKq9jrPMDN99CDaeN4SeQUhY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTc4/MjU3LTE1NTAyMjMx/MDYtMTYxMS5qcGVn.jpeg",
+  "Quality Bastard - Cap Tost Mixtape": "https://i.discogs.com/vx8Mlo0WchHD0vQOQM_qEd7VTFjV7kv9WeqlM_w_kMc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTk2/ODkwLTE2NzcxNTA1/OTQtMTUxOS5qcGVn.jpeg",
+  "Mecom - La classe delle elementari": "https://i.discogs.com/KYq7xiDYzGGftpaGMjbqm2HGXJA5ovqCb0PF6_iS1Ns/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMjg2/NzItMTM2MTg4NTIz/NS01MzIwLmpwZWc.jpeg",
+  "SupaBeatz prod. - 2 Calci in bocca": "https://i.discogs.com/Prwa1HA37HFtxVSgzzEcw8524EN6lEyGLt-qTwmWuTg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODEz/MDUtMTMzNjEzNjI5/Ny5qcGVn.jpeg",
   "Quilo Sa Razza - Come Sun Tzu": "https://i.ytimg.com/vi/Oqrs_e60Bv4/hqdefault.jpg",
   "Erma - Pluk": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020991fbf86368715cbe15fc51",
   "JK - Diamante": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0287796b37a1b691c2dad64e98",
