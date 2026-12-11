@@ -34,6 +34,7 @@ export const collabItems = {
 };
 
 const collabCovers = {
+  "DragWan - Colpiscimi ep": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/fa4657c8f4ce9bf1_Screenshot%202026-12-12%20001314.png",
   "Save HipHop compilation": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/25bd2020f8645d17_save%20hip-hop.png",
   "Elfa - Missantropa": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/4cc80873c9ab81a6_elfa%20missantropa.jpg",
   "Stritti - Fantasy": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/5e5b611a42ca88b1_Stritti%20Fantasy.jpg",
