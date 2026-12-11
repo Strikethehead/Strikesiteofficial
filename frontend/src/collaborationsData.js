@@ -34,6 +34,7 @@ export const collabItems = {
 };
 
 const collabCovers = {
+  "Rico - HERTZMUSIC": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/c95a517da50e4203_Screenshot%202026-12-11%20231812.png",
   "Pat - RapDiecicento": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/ccec755c2ca03141_Screenshot%202026-12-11%20231337.png",
   "Keep it Real - Fallo Realmente vol.1": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/abe0c12ac4844247_images%20%281%29.jpg",
   "Josef K - No Matter (Romania)": "https://i1.sndcdn.com/avatars-bsF6qM4T19rPc32n-eKMzdA-t500x500.jpg",
