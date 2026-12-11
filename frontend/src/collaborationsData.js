@@ -51,7 +51,7 @@ const collabCovers = {
   "Quilo Sa Razza - Come Sun Tzu": "https://i.ytimg.com/vi/Oqrs_e60Bv4/hqdefault.jpg",
   "Erma - Pluk": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020991fbf86368715cbe15fc51",
   "JK - Diamante": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0287796b37a1b691c2dad64e98",
-  "Mr Phormula - Cymraeg Worldwide (Galles)": "https://i.ytimg.com/vi/8NTZ1YgvJkA/hqdefault.jpg",
+  "Mr Phormula - Cymraeg Worldwide (Galles)": "https://f4.bcbits.com/img/a1297168101_10.jpg",
   "JK - Astra Aeterna": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02029fc8cfc48f5f6722f5738b",
   "JK - Supernovae": "https://cdn-images.dzcdn.net/images/cover/93a4f3fefc5fb98a1b9f4b516a384648/250x250-000000-80-0-0.jpg",
   "Mastafive - Euforia Collabo": "https://cdn-images.dzcdn.net/images/cover/fc163c22b8f79c18dbdfb7ab785c4df2/250x250-000000-80-0-0.jpg",
