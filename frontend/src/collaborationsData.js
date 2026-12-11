@@ -34,6 +34,7 @@ export const collabItems = {
 };
 
 const collabCovers = {
+  "Mas.T - Rap Games": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/a2fc44f36d7c117d_ab67616d00001e02f80c48d04a588d2ba4aaa38b.jpg",
   "Dhiram Records - Street Tape vol.1": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/41989663897f78cd_artworks-000019828844-2hiwtw-t1080x1080.jpg",
   "Al Fo - I Believe": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/4cc33440335fbe8e_99c5e9dad1.webp",
   "Kitz - Music Paiura": "https://f4.bcbits.com/img/a3120833038_10.jpg",
