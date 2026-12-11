@@ -85,7 +85,7 @@ const collabCovers = {
   "Erma - KUMI": "https://cdn-images.dzcdn.net/images/cover/3ff2feea96f2ffbc163b02f5b901b8a9/250x250-000000-80-0-0.jpg",
   "Erma - Regnum Sardiniae": "https://cdn-images.dzcdn.net/images/cover/c5983a18405622bdb224ccfac81ea3ef/250x250-000000-80-0-0.jpg",
   "Erma - Ermatico": "https://cdn-images.dzcdn.net/images/cover/bed39c78f0ff590dac012462da82b78f/250x250-000000-80-0-0.jpg",
-  "Mastafive - Dammi un beat": "https://cdn-images.dzcdn.net/images/cover/5e119651e72ed784c128da13e1733464/250x250-000000-80-0-0.jpg",
+  "Mastafive - Dammi un beat": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/f43877263e2a21ba_images%20%282%29.jpg",
   "Erma - Ermageddon": "https://cdn-images.dzcdn.net/images/cover/438acaa22d76dd55f0325f72d04b8257/250x250-000000-80-0-0.jpg",
   "Kalafro Sound Power - Bergamotto Showcase": "https://cdn-images.dzcdn.net/images/cover/646a3c6ea541c8eb961c53253df0f9ac/250x250-000000-80-0-0.jpg",
 };
