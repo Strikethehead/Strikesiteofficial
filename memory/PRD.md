@@ -78,3 +78,6 @@ Sito promozionale per artista Hip-Hop "Strike The Head" con video YouTube in hom
 
 ## 2026-12-10 - FEAT covers
 - Added 21 verified cover thumbnails to FEAT (Spotify oEmbed, Deezer API, YouTube thumbs) via `collabCovers` map in collaborationsData.js; unmatched entries stay text-only.
+
+## 2026-12-11 - Mixtape
+- Added Discografia "Mixtape" subsection: Curriculum Vitae Mixtape (2013), cover public asset, link Bandcamp bmrecords.
