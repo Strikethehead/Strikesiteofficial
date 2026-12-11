@@ -33,6 +33,11 @@ export const collabItems = {
   "2001": "Supervirzi Corporation - Zona Stretta"
 };
 
+const countryFlags = {
+  Nederland: "nl", France: "fr", Galles: "gb-wls", Wales: "gb-wls", Romania: "ro", Indonesia: "id",
+  Colombia: "co", "South Korea": "kr", Poland: "pl", Spain: "es", Greece: "gr", Hungary: "hu",
+};
+
 const DEFAULT_COVER = "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/7006e0cc43162397_artworks-000066611462-iuy5v5-t500x500.jpg";
 
 const collabCovers = {
@@ -117,5 +122,8 @@ const collabCovers = {
 export function getCollabItems(year) {
   const data = collabItems[year];
   if (!data) return [];
-  return data.split("|").map(title => ({ title, cover: collabCovers[title] || DEFAULT_COVER }));
+  return data.split("|").map(title => {
+    const country = (title.match(/\(([^)]*)\)\s*$/) || [])[1];
+    return { title, cover: collabCovers[title] || DEFAULT_COVER, flag: countryFlags[country] || null, country };
+  });
 }

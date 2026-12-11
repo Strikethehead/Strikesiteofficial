@@ -87,3 +87,4 @@ Sito promozionale per artista Hip-Hop "Strike The Head" con video YouTube in hom
 - FEAT: horizontal wrap grid of square tiles (cover or empty placeholder) with title below. Covers map in collaborationsData.js (collabCovers) to fill as user uploads.
 - FEAT: +14 Discogs covers (i.discogs.com 150px thumbs). Total ~35 covers.
 - FEAT: +5 Bandcamp covers (Summer Vibes 1/2, Tridream State, Movement Mixtape, Music Paiura) + Brunovic HQ. User-supplied covers for many others.
+- FEAT: default vinyl cover for missing; country flag badge (flagcdn.com) parsed from trailing "(Country)" in title via countryFlags map.

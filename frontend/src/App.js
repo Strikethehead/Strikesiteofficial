@@ -836,7 +836,16 @@ const CollaborationsSection = () => {
                 {expandedYear === year && (
                   <div className="px-4 pb-4 flex flex-wrap gap-4">
                     {items.map((collab, index) => (
-                      <div key={`collab-${year}-${index}`} className="w-28 sm:w-32" data-testid={`collab-item-${year}-${index}`}>
+                      <div key={`collab-${year}-${index}`} className="relative w-28 sm:w-32" data-testid={`collab-item-${year}-${index}`}>
+                        {collab.flag && (
+                          <img
+                            src={`https://flagcdn.com/w40/${collab.flag}.png`}
+                            alt={collab.country}
+                            title={collab.country}
+                            className="absolute top-1.5 right-1.5 z-10 w-6 h-auto shadow-md border border-black/40"
+                            data-testid={`collab-flag-${year}-${index}`}
+                          />
+                        )}
                         {collab.cover ? (
                           <img 
                             src={collab.cover} 
