@@ -587,7 +587,7 @@ const DiscographySection = () => {
         <div className="mt-12">
           <h3 className="text-sm tracking-[0.2em] uppercase text-[#D4AF37] mb-6">Mixtape</h3>
           <div className="discography-grid" data-testid="mixtapes-grid">
-            <AlbumCard type="Mixtape" year="2013" title="Curriculum Vitae Mixtape" artist="Strike The Head" index={0} coverImage="https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/1ed7e60b7a92507f_curriculum%20vitae%20mixtape.jpg" buyUrl="https://bmrecords.bandcamp.com/album/curriculum-vitae-mixtape" buyLabel="Scarica" />
+            <AlbumCard type="Mixtape" year="2013" title="Curriculum Vitae" artist="Strike The Head" index={0} coverImage="https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/1ed7e60b7a92507f_curriculum%20vitae%20mixtape.jpg" buyUrl="https://bmrecords.bandcamp.com/album/curriculum-vitae-mixtape" buyLabel="Scarica" />
           </div>
         </div>
       </div>
