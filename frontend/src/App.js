@@ -834,17 +834,19 @@ const CollaborationsSection = () => {
                   <span className="text-zinc-500 text-sm">{items.length} {items.length === 1 ? 'collaborazione' : 'collaborazioni'}</span>
                 </button>
                 {expandedYear === year && (
-                  <div className="px-4 pb-4 space-y-3">
+                  <div className="px-4 pb-4 flex flex-wrap gap-4">
                     {items.map((collab, index) => (
-                      <div key={`collab-${year}-${index}`} className="flex items-center gap-3 pl-4 border-l border-[#D4AF37]/30 py-2">
-                        {collab.cover && (
+                      <div key={`collab-${year}-${index}`} className="w-28 sm:w-32" data-testid={`collab-item-${year}-${index}`}>
+                        {collab.cover ? (
                           <img 
                             src={collab.cover} 
                             alt={collab.title}
-                            className="w-12 h-12 object-cover border border-white/10"
+                            className="w-full aspect-square object-cover border border-white/10"
                           />
+                        ) : (
+                          <div className="w-full aspect-square border border-white/10 bg-white/[0.03]" data-testid={`collab-placeholder-${year}-${index}`} />
                         )}
-                        <p className="text-zinc-400 text-sm flex-1">{collab.title}</p>
+                        <p className="text-zinc-400 text-xs mt-2 leading-snug">{collab.title}</p>
                       </div>
                     ))}
                   </div>
