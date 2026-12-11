@@ -33,6 +33,8 @@ export const collabItems = {
   "2001": "Supervirzi Corporation - Zona Stretta"
 };
 
+const DEFAULT_COVER = "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/7006e0cc43162397_artworks-000066611462-iuy5v5-t500x500.jpg";
+
 const collabCovers = {
   "Misterkumasca - Impronte": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/81a83c054c9a2b9d_misterkumasca.jpg",
   "Bolo Creatore - Golem 2": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/37f54ba6ab79b0f4_bolo%20creatore%20Golem%202.jpg",
@@ -115,5 +117,5 @@ const collabCovers = {
 export function getCollabItems(year) {
   const data = collabItems[year];
   if (!data) return [];
-  return data.split("|").map(title => ({ title, cover: collabCovers[title] || null }));
+  return data.split("|").map(title => ({ title, cover: collabCovers[title] || DEFAULT_COVER }));
 }
