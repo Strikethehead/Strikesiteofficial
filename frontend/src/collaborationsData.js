@@ -34,6 +34,7 @@ export const collabItems = {
 };
 
 const collabCovers = {
+  "Bustaphort - Collection 2006-2012 (Spain)": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/33a7f9f98e60dff5_Bustaphort.jpg",
   "El Cebero de la SL - Fina Estampa (Colombia)": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/0cff2b45dd9515b9_finaestampa.jpg",
   "El Cebero de la SL - Tiempo pa Matar (Colombia)": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/955a9499a9631cd5_tempopamatar.jpg",
   "Rico - HERTZMUSIC": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/ebd0c3a15ebebeef_hertzmusic.jpg",
