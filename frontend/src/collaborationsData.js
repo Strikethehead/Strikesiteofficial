@@ -34,6 +34,7 @@ export const collabItems = {
 };
 
 const collabCovers = {
+  "Canebullo - Solista ma non troppo": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/7e7f281872ab6321_Screenshot%202026-12-11%20232935.png",
   "BabyTraxx - Babytraxx is James Digger (France)": "https://f4.bcbits.com/img/a3519065749_10.jpg",
   "4MYPEOPLE vol.1 WeGotFlava": "https://i.discogs.com/Do9BRixicxy8Vy-Zxm1yxmUTS2xHKLJ-rW_HhbdZsBQ/rs:fit/g:sm/q:90/h:390/w:390/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMTE5/NzktMTQzMTYzOTc0/MS0zNTgwLmpwZWc.jpeg",
   "Rico - HERTZMUSIC": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/c95a517da50e4203_Screenshot%202026-12-11%20231812.png",
