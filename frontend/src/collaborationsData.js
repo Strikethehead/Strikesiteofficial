@@ -34,6 +34,7 @@ export const collabItems = {
 };
 
 const collabCovers = {
+  "Josef K - No Matter (Romania)": "https://i1.sndcdn.com/avatars-bsF6qM4T19rPc32n-eKMzdA-t500x500.jpg",
   "Viola Ent. - Torino non e piu Fiat": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/c9f7dffb41ea2e39_Screenshot%202026-12-11%20224637.png",
   "Simmy Summer - Chaos": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/a929942e88ccaa33_images.jpg",
   "Mastafive & Fabio Musta - La prima scelta": "https://i0.wp.com/www.rapmaniacz.com/wp-content/uploads/2024/01/MastafiveFabioMustaOyosheStrikeTheHeadKenziePrimascelta.jpg?fit=500%2C500&ssl=1",
