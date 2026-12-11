@@ -34,6 +34,10 @@ export const collabItems = {
 };
 
 const collabCovers = {
+  "El Cebero de la SL - Fina Estampa (Colombia)": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/0cff2b45dd9515b9_finaestampa.jpg",
+  "El Cebero de la SL - Tiempo pa Matar (Colombia)": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/955a9499a9631cd5_tempopamatar.jpg",
+  "Rico - HERTZMUSIC": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/ebd0c3a15ebebeef_hertzmusic.jpg",
+  "7Peccati - DYNAMIKE 2007": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/7596b508fda56404_dynamike.jpg",
   "Kazebeatz - I WANT GO AWAY (Θελω να φυγω μακρυα) (Greece)": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/a0f978e9bbec0bd7_kazebeatz.jpg",
   "Dj Seby - Blackzone Mixtape vol.6": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/41c733cd56ec4a63_Screenshot%202026-12-11%20235056.png",
   "Dj Frankie O - Insoliti Inediti": "https://i.discogs.com/UeYiGu4ML-_kD7lAknp8_o4Aj1xLnqB4MoubqIq69GQ/rs:fit/g:sm/q:40/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5MTQz/OTUtMTQ1MTU1NTk2/Ni03NzQ5LmpwZWc.jpeg",
@@ -50,7 +54,6 @@ const collabCovers = {
   "Canebullo - Solista ma non troppo": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/7e7f281872ab6321_Screenshot%202026-12-11%20232935.png",
   "BabyTraxx - Babytraxx is James Digger (France)": "https://f4.bcbits.com/img/a3519065749_10.jpg",
   "4MYPEOPLE vol.1 WeGotFlava": "https://i.discogs.com/Do9BRixicxy8Vy-Zxm1yxmUTS2xHKLJ-rW_HhbdZsBQ/rs:fit/g:sm/q:90/h:390/w:390/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwMTE5/NzktMTQzMTYzOTc0/MS0zNTgwLmpwZWc.jpeg",
-  "Rico - HERTZMUSIC": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/c95a517da50e4203_Screenshot%202026-12-11%20231812.png",
   "Pat - RapDiecicento": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/ccec755c2ca03141_Screenshot%202026-12-11%20231337.png",
   "Keep it Real - Fallo Realmente vol.1": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/abe0c12ac4844247_images%20%281%29.jpg",
   "Josef K - No Matter (Romania)": "https://i1.sndcdn.com/avatars-bsF6qM4T19rPc32n-eKMzdA-t500x500.jpg",
