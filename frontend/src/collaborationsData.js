@@ -34,6 +34,12 @@ export const collabItems = {
 };
 
 const collabCovers = {
+  "Al Fo - I Believe": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/4cc33440335fbe8e_99c5e9dad1.webp",
+  "Kitz - Music Paiura": "https://f4.bcbits.com/img/a3120833038_10.jpg",
+  "The Movement Mixtape vol.1": "https://f4.bcbits.com/img/a3448762080_10.jpg",
+  "G-Soul - Tridream State (Spain)": "https://f4.bcbits.com/img/a1590999652_10.jpg",
+  "Summer Vibes vol.2 B.M. records": "https://f4.bcbits.com/img/a1909916639_10.jpg",
+  "Summer Vibes vol.1": "https://f4.bcbits.com/img/a3570075138_10.jpg",
   "21 Grammi - Orgoglio nazionale": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/5fa732062ff6c0bd_Screenshot%202026-12-11%20233323.png",
   "Izanami - Con le unghie": "https://www.goodymusic.it/public/foto_articoli/3003-con-le-unghie-s.jpg",
   "Canebullo - Solista ma non troppo": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/7e7f281872ab6321_Screenshot%202026-12-11%20232935.png",
@@ -47,7 +53,7 @@ const collabCovers = {
   "Simmy Summer - Chaos": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/a929942e88ccaa33_images.jpg",
   "Mastafive & Fabio Musta - La prima scelta": "https://i0.wp.com/www.rapmaniacz.com/wp-content/uploads/2024/01/MastafiveFabioMustaOyosheStrikeTheHeadKenziePrimascelta.jpg?fit=500%2C500&ssl=1",
   "Hanzo Reiza - Hikki Dojo Freestyle 14": "https://i0.wp.com/www.rapmaniacz.com/wp-content/uploads/2025/03/HanzoReizaStrikeTheHeadHikkiDojofreestyle14.jpg?resize=300%2C300&ssl=1",
-  "Radio Rade & Dj Spark - Il Progetto Brunovic": "https://i.discogs.com/qxjGW-DO-jIUyhirdhh5iJEPMBM0HUHkpAz6p2PZDjg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0Nzky/ODQtMTM5NDQxMTE5/Ni0xNzI5LmpwZWc.jpeg",
+  "Radio Rade & Dj Spark - Il Progetto Brunovic": "https://f4.bcbits.com/img/a2801695144_10.jpg",
   "Sparadust - Boom Balcanic Bap": "https://i.discogs.com/kPAtkB4TI0-a5tc3U8Oqp-Vd7e1bA1SOw30EB2CMzY0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1OTQx/NDEtMTQ1ODkzNDc3/NC02ODEzLmpwZWc.jpeg",
   "Stritti - HipHopCorn": "https://i.discogs.com/B2mxtT90zkK0rf_8F-Zd9AsjjsiDCpUwp5uFeYbzi3Q/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxMTYy/OTYtMTQ1NTQ0OTg1/OS02NDYxLmpwZWc.jpeg",
   "Rand Slam - Rimajinasi (Indonesia)": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/7a4962ed8585f066_0de2f1e4016c00d93b19c837b87faa0d.500x500x1.jpg",
