@@ -20,7 +20,7 @@ export const collabItems = {
   "2014": "The Movement Mixtape vol.1|Dj Seby - Blackzone Mixtape vol.6|Radio Rade & Dj Spark - Il Progetto Brunovic|Manifesto - Seriamente",
   "2013": "Jap & Paggio - HipHopcrisia|Bustaphort - Collection 2006-2012 (Spain)|Dj Jad - Cool Tape|G-Soul - Tridream State (Spain)|DragWan - Lost Traxxx|Rikom Carnera - Il suono della campana",
   "2012": "Rico - HERTZMUSIC|Erma - KUMI|4MYPEOPLE vol.1 WeGotFlava",
-  "2011": "Kabin - CHECKPOINT (Hungary)|7Peccati - DYNAMIKE 2007|DragWan - Colpiscimi ep|Save HipHop compilation|Elfa - Missantropa|Kitz - Music Paiura|Erma - Regnum Sardiniae|El Cebero de la SL - Fina Estampa (Colombia)|Bolo Creatore - Golem 2",
+  "2011": "Kabin - CHECKPOINT (Hungary)|Kazebeatz - I WANT GO AWAY (Θελω να φυγω μακρυα) (Greece)|7Peccati - DYNAMIKE 2007|DragWan - Colpiscimi ep|Save HipHop compilation|Elfa - Missantropa|Kitz - Music Paiura|Erma - Regnum Sardiniae|El Cebero de la SL - Fina Estampa (Colombia)|Bolo Creatore - Golem 2",
   "2010": "Ruido & Fame126 - Zero Cloni Mixtape vol.1|El Cebero de la SL - Tiempo pa Matar (Colombia)",
   "2009": "TrainingDay vol.1 Groove Magazine|Maury B - One Day|Mecom - La classe delle elementari|BabyTraxx - Babytraxx is James Digger (France)|SupaBeatz prod. - 2 Calci in bocca",
   "2008": "Don Stefano - Diamanti Mixtape",
@@ -34,6 +34,7 @@ export const collabItems = {
 };
 
 const collabCovers = {
+  "Kazebeatz - I WANT GO AWAY (Θελω να φυγω μακρυα) (Greece)": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/a0f978e9bbec0bd7_kazebeatz.jpg",
   "Dj Seby - Blackzone Mixtape vol.6": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/41c733cd56ec4a63_Screenshot%202026-12-11%20235056.png",
   "Dj Frankie O - Insoliti Inediti": "https://i.discogs.com/UeYiGu4ML-_kD7lAknp8_o4Aj1xLnqB4MoubqIq69GQ/rs:fit/g:sm/q:40/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5MTQz/OTUtMTQ1MTU1NTk2/Ni03NzQ5LmpwZWc.jpeg",
   "Mas.T - Rap Games": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/a2fc44f36d7c117d_ab67616d00001e02f80c48d04a588d2ba4aaa38b.jpg",
