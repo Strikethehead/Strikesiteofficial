@@ -48,7 +48,7 @@ const collabCovers = {
   "Quality Bastard - Cap Tost Mixtape": "https://i.discogs.com/vx8Mlo0WchHD0vQOQM_qEd7VTFjV7kv9WeqlM_w_kMc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTk2/ODkwLTE2NzcxNTA1/OTQtMTUxOS5qcGVn.jpeg",
   "Mecom - La classe delle elementari": "https://i.discogs.com/KYq7xiDYzGGftpaGMjbqm2HGXJA5ovqCb0PF6_iS1Ns/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMjg2/NzItMTM2MTg4NTIz/NS01MzIwLmpwZWc.jpeg",
   "SupaBeatz prod. - 2 Calci in bocca": "https://i.discogs.com/Prwa1HA37HFtxVSgzzEcw8524EN6lEyGLt-qTwmWuTg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODEz/MDUtMTMzNjEzNjI5/Ny5qcGVn.jpeg",
-  "Quilo Sa Razza - Come Sun Tzu": "https://i.ytimg.com/vi/Oqrs_e60Bv4/hqdefault.jpg",
+  "Quilo Sa Razza - Come Sun Tzu": "https://cdn-images.dzcdn.net/images/cover/e940274e52b9d5091bc2fb2cc8e9633e/500x500-000000-80-0-0.jpg",
   "Erma - Pluk": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020991fbf86368715cbe15fc51",
   "JK - Diamante": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0287796b37a1b691c2dad64e98",
   "Mr Phormula - Cymraeg Worldwide (Galles)": "https://f4.bcbits.com/img/a1297168101_10.jpg",
