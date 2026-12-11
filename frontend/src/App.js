@@ -18,7 +18,8 @@ const livePhotos = [
   "https://customer-assets.emergentagent.com/job_beat-maker-75/artifacts/da9sghrz_Strike%20The%20Head%202.jpg",
   "https://customer-assets.emergentagent.com/job_beat-maker-75/artifacts/qs3usoti_StrikeTheHead%20RAI.png",
   "https://customer-assets.emergentagent.com/job_beat-maker-75/artifacts/ic9a7ek5_untiebisunti2.jpg",
-  "https://customer-assets.emergentagent.com/job_beat-maker-75/artifacts/nw8wuaus_Torinow2.jpg"
+  "https://customer-assets.emergentagent.com/job_beat-maker-75/artifacts/nw8wuaus_Torinow2.jpg",
+  "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/e3173fe30518880a_photo_2026-12-11_22-23-21.jpg"
 ];
 
 // Artist Data
