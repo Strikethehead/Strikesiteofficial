@@ -496,7 +496,7 @@ const BioSection = () => {
 };
 
 // Album Card Content Component
-const AlbumCardContent = ({ type, year, title, artist, coverImage, spotifyUrl, buyUrl }) => (
+const AlbumCardContent = ({ type, year, title, artist, coverImage, spotifyUrl, buyUrl, buyLabel = "Acquista" }) => (
   <>
     {coverImage && (
       <div className="album-cover mb-4">
@@ -520,14 +520,14 @@ const AlbumCardContent = ({ type, year, title, artist, coverImage, spotifyUrl, b
     {buyUrl && !spotifyUrl && (
       <div className="mt-3 flex items-center gap-2 text-[#D4AF37] text-sm">
         <ExternalLink size={14} />
-        <span className="tracking-wider uppercase">Acquista</span>
+        <span className="tracking-wider uppercase">{buyLabel}</span>
       </div>
     )}
   </>
 );
 
 // Album Card Component
-const AlbumCard = ({ type, year, title, artist, index, coverImage, spotifyUrl, buyUrl }) => {
+const AlbumCard = ({ type, year, title, artist, index, coverImage, spotifyUrl, buyUrl, buyLabel }) => {
   const linkUrl = spotifyUrl || buyUrl;
   
   if (linkUrl) {
@@ -540,7 +540,7 @@ const AlbumCard = ({ type, year, title, artist, index, coverImage, spotifyUrl, b
         style={{ animationDelay: `${index * 0.1}s` }}
         data-testid={`album-card-${index}`}
       >
-        <AlbumCardContent type={type} year={year} title={title} artist={artist} coverImage={coverImage} spotifyUrl={spotifyUrl} buyUrl={buyUrl} />
+        <AlbumCardContent type={type} year={year} title={title} artist={artist} coverImage={coverImage} spotifyUrl={spotifyUrl} buyUrl={buyUrl} buyLabel={buyLabel} />
       </a>
     );
   }
@@ -551,7 +551,7 @@ const AlbumCard = ({ type, year, title, artist, index, coverImage, spotifyUrl, b
       style={{ animationDelay: `${index * 0.1}s` }}
       data-testid={`album-card-${index}`}
     >
-      <AlbumCardContent type={type} year={year} title={title} artist={artist} coverImage={coverImage} spotifyUrl={spotifyUrl} buyUrl={buyUrl} />
+      <AlbumCardContent type={type} year={year} title={title} artist={artist} coverImage={coverImage} spotifyUrl={spotifyUrl} buyUrl={buyUrl} buyLabel={buyLabel} />
     </div>
   );
 };
@@ -587,7 +587,7 @@ const DiscographySection = () => {
         <div className="mt-12">
           <h3 className="text-sm tracking-[0.2em] uppercase text-[#D4AF37] mb-6">Mixtape</h3>
           <div className="discography-grid" data-testid="mixtapes-grid">
-            <AlbumCard type="Mixtape" year="2013" title="Curriculum Vitae Mixtape" artist="Strike The Head" index={0} coverImage="https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/1ed7e60b7a92507f_curriculum%20vitae%20mixtape.jpg" buyUrl="https://bmrecords.bandcamp.com/album/curriculum-vitae-mixtape" />
+            <AlbumCard type="Mixtape" year="2013" title="Curriculum Vitae Mixtape" artist="Strike The Head" index={0} coverImage="https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/1ed7e60b7a92507f_curriculum%20vitae%20mixtape.jpg" buyUrl="https://bmrecords.bandcamp.com/album/curriculum-vitae-mixtape" buyLabel="Scarica" />
           </div>
         </div>
       </div>
