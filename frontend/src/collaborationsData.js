@@ -34,6 +34,10 @@ export const collabItems = {
 };
 
 const collabCovers = {
+  "Bolo Creatore - Golem 2": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/37f54ba6ab79b0f4_bolo%20creatore%20Golem%202.jpg",
+  "Cisa - Suonoibrido vol.2": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/c89e5130431ee686_suono%20ibrido%20vol.2.jpg",
+  "Bolo Creatore - Golem": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/a0e095a5d2d0116d_Golem.jpg",
+  "TrainingDay vol.1 Groove Magazine": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/4b15366bb3358fbc_Training%20Day.jpg",
   "Supervirzi Corporation - Zona Stretta": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/e02adea5fb6c5a4a_zonastretta.png",
   "Rikom Carnera - Il suono della campana": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/2f2645c767d1d788_Screenshot%202026-12-12%20001537.png",
   "Ruido & Fame126 - Zero Cloni Mixtape vol.1": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/c3a98c86eae5ff52_Screenshot%202026-12-12%20001411.png",
