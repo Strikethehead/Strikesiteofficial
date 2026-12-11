@@ -34,6 +34,7 @@ export const collabItems = {
 };
 
 const collabCovers = {
+  "Misterkumasca - Impronte": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/81a83c054c9a2b9d_misterkumasca.jpg",
   "Bolo Creatore - Golem 2": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/37f54ba6ab79b0f4_bolo%20creatore%20Golem%202.jpg",
   "Cisa - Suonoibrido vol.2": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/c89e5130431ee686_suono%20ibrido%20vol.2.jpg",
   "Bolo Creatore - Golem": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/a0e095a5d2d0116d_Golem.jpg",
