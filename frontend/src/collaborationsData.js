@@ -41,6 +41,7 @@ const countryFlags = {
 const DEFAULT_COVER = "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/7006e0cc43162397_artworks-000066611462-iuy5v5-t500x500.jpg";
 
 const collabCovers = {
+  "Quality Bastard - Basement 2000-2004": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/ee62ceecc17c449d_IMG_20261212_013929.jpg",
   "KjNoone - Brotha Fight": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/2f2c634694ff86c7_IMG_20261212_013543.jpg",
   "Dabee & Black King - Nucleo Compatto vol.2": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/2fcce7454df5f590_IMG_20261212_013742.jpg",
   "Hiphop&Stop - Underground": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/d163cb8d2346d748_IMG_20261212_013849.jpg",
