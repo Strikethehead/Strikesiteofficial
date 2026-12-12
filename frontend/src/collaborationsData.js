@@ -41,6 +41,7 @@ const countryFlags = {
 const DEFAULT_COVER = "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/7006e0cc43162397_artworks-000066611462-iuy5v5-t500x500.jpg";
 
 const collabCovers = {
+  "Maury B - One Day": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/509dbdf0501d66fe_R-5739873-1401351411-7393.jpg",
   "Misterkumasca - Impronte": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/81a83c054c9a2b9d_misterkumasca.jpg",
   "Bolo Creatore - Golem 2": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/37f54ba6ab79b0f4_bolo%20creatore%20Golem%202.jpg",
   "Cisa - Suonoibrido vol.2": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/c89e5130431ee686_suono%20ibrido%20vol.2.jpg",
