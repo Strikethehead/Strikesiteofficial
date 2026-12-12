@@ -41,6 +41,7 @@ const countryFlags = {
 const DEFAULT_COVER = "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/7006e0cc43162397_artworks-000066611462-iuy5v5-t500x500.jpg";
 
 const collabCovers = {
+  "Dj Mesta - Invasione Mixtape vol.1": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/8c8ea66178b1de50_IMG_9d3f4e5c-60ac-47cc-b5de-71d6b5a145e7.webp",
   "Quality Bastard - Basement 2000-2004": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/ee62ceecc17c449d_IMG_20261212_013929.jpg",
   "KjNoone - Brotha Fight": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/2f2c634694ff86c7_IMG_20261212_013543.jpg",
   "Dabee & Black King - Nucleo Compatto vol.2": "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/2fcce7454df5f590_IMG_20261212_013742.jpg",
