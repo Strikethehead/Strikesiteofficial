@@ -24,7 +24,7 @@ export const collabItems = {
   "2010": "Ruido & Fame126 - Zero Cloni Mixtape vol.1|El Cebero de la SL - Tiempo pa Matar (Colombia)",
   "2009": "TrainingDay vol.1 Groove Magazine|Maury B - One Day|Mecom - La classe delle elementari|BabyTraxx - Babytraxx is James Digger (France)|SupaBeatz prod. - 2 Calci in bocca",
   "2008": "Don Stefano - Diamanti Mixtape",
-  "2007": "Xmas Compilation vol.2|Don Stefanuccio - Dolce Veleno Mixtapes",
+  "2007": "GrigioTorino - Xmas Compilation vol.2|Don Stefanuccio - Dolce Veleno Mixtapes",
   "2006": "Bolo Creatore - Golem|KjNoone - Brotha Fight|21 Grammi - Orgoglio nazionale|Erma - Ermatico|Mas.T - Rap Games|Dhiram Records - Street Tape vol.1|Dj Frankie O - Insoliti Inediti",
   "2005": "Lingo - S.T.A.W.A. (Poland)|Cisa - Suonoibrido vol.2|Kalafro Sound Power - Bergamotto Showcase|Music & Movie compilation SkyTv|Mastafive - Dammi un beat",
   "2004": "Sampler03 DaBombMagazine|Cisa - Suonoibrido vol.1|Hip Hop United (Nederland)|Adry - Va Cosi (Spain)|Quality Bastard - Basement 2000-2004|Canebullo - Solista ma non troppo|Izanami - Con le unghie",
