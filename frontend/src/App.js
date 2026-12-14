@@ -339,6 +339,44 @@ const HeroSection = () => {
 };
 
 // New Album Section - POETRIX
+const RELEASE_DATE = new Date("2026-12-18T00:00:00+01:00").getTime();
+
+const getTimeLeft = () => {
+  const diff = Math.max(0, RELEASE_DATE - Date.now());
+  return {
+    giorni: Math.floor(diff / 86400000),
+    ore: Math.floor(diff / 3600000) % 24,
+    minuti: Math.floor(diff / 60000) % 60,
+    secondi: Math.floor(diff / 1000) % 60,
+    done: diff === 0,
+  };
+};
+
+const Countdown = () => {
+  const [time, setTime] = useState(getTimeLeft);
+  useEffect(() => {
+    const t = setInterval(() => setTime(getTimeLeft()), 1000);
+    return () => clearInterval(t);
+  }, []);
+
+  if (time.done) {
+    return <p className="text-center text-[#D4AF37] font-heading text-3xl uppercase tracking-wider mb-12" data-testid="countdown-done">Ora disponibile</p>;
+  }
+
+  return (
+    <div className="flex justify-center gap-3 sm:gap-6 mb-12" data-testid="poetrix-countdown">
+      {["giorni", "ore", "minuti", "secondi"].map((unit) => (
+        <div key={unit} className="w-16 sm:w-24 py-3 sm:py-4 border border-[#D4AF37]/30 bg-black/40 text-center">
+          <span className="block font-heading text-3xl sm:text-5xl text-[#D4AF37] tabular-nums" data-testid={`countdown-${unit}`}>
+            {String(time[unit]).padStart(2, "0")}
+          </span>
+          <span className="block text-[10px] sm:text-xs tracking-[0.2em] uppercase text-zinc-500 mt-1">{unit}</span>
+        </div>
+      ))}
+    </div>
+  );
+};
+
 const NewAlbumSection = () => {
   const albumCover = "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/5a5e656156876c59_COVER_ALBUM.webp";
   const pressKitUrl = "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/ce936af3a909d9c8_PRESS_KIT_MULTILANGUAGE.zip";
@@ -358,6 +396,8 @@ const NewAlbumSection = () => {
             />
           </div>
         </div>
+
+        <Countdown />
 
         <div className="text-center mb-8">
           <p className="text-[#D4AF37] text-sm tracking-[0.3em] uppercase mb-2 animate-fadeInUp">Nuovo Album</p>
