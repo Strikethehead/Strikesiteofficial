@@ -346,6 +346,18 @@ const NewAlbumSection = () => {
   return (
     <section id="new-album" className="section py-20" style={{ background: "linear-gradient(180deg, #0A0A0A 0%, #1a1a1a 50%, #0A0A0A 100%)" }} data-testid="new-album-section">
       <div className="container">
+        <div className="max-w-3xl mx-auto mb-16 animate-fadeInUp" data-testid="poetrix-preview-video">
+          <div className="video-container">
+            <iframe
+              src="https://www.youtube.com/embed/Z66ypL1I1Ag?rel=0&modestbranding=1"
+              title="POETRIX in anteprima al Be! Comics Xmas 2026 a Torino"
+              frameBorder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
+            />
+          </div>
+        </div>
+
         <div className="text-center mb-8">
           <p className="text-[#D4AF37] text-sm tracking-[0.3em] uppercase mb-2 animate-fadeInUp">Nuovo Album</p>
           <h2 className="font-heading text-4xl md:text-5xl uppercase tracking-wider animate-fadeInUp">In Uscita Il 18 Dicembre</h2>

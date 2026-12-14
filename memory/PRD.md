@@ -88,3 +88,4 @@ Sito promozionale per artista Hip-Hop "Strike The Head" con video YouTube in hom
 - FEAT: +14 Discogs covers (i.discogs.com 150px thumbs). Total ~35 covers.
 - FEAT: +5 Bandcamp covers (Summer Vibes 1/2, Tridream State, Movement Mixtape, Music Paiura) + Brunovic HQ. User-supplied covers for many others.
 - FEAT: default vinyl cover for missing; country flag badge (flagcdn.com) parsed from trailing "(Country)" in title via countryFlags map.
+- New album section: added YouTube preview video Z66ypL1I1Ag (POETRIX anteprima Be! Comics Xmas) above "In uscita il 18 dicembre".
