@@ -2,6 +2,7 @@ import React, { useEffect, useState, useCallback } from "react";
 import "@/App.css";
 import { Instagram, Youtube, Music2, Facebook, ChevronDown, Play, ExternalLink, ChevronLeft, ChevronRight } from "lucide-react";
 import { collabYears, getCollabItems } from './collaborationsData';
+import { bioLanguages, bioTexts } from './bioTranslations';
 import { PhotoSlider, YearAccordion, CsfCalendarModal } from './components/LiveComponents';
 
 // Constants
@@ -203,38 +204,6 @@ const livePerformances = [
   { year: "2001", event: "Spray Art", location: "Chieri" },
   { year: "1999", event: "Tam-Tam Boum Cha", location: "Carmagnola" }
 ];
-
-const biographyText = `Sulla scena dal 1998, membro di Zulu Nation Italia, e della Gatekeepaz crew. Artista indipendente di B.M.records, OneDayLabel, e KOF97.
-
-Viene notato nel 2002 su ERMAGEDDON di Erma stampato da Vitaminic, nel 2003 DJ MESTA lo inserisce in INVASIONE MIXTAPE vol.1 con il suo gruppo di allora le "Menti Folli" insieme a Kyosho, nel 2004 fa parte della compilation "HIP HOP UNITED a european Hip-Hop compilation", distribuito da FAT BEATS nei Paesi Bassi, nello stesso anno esce in edicola con il singolo "SOGNI" prodotto da Mastafive inserito nel "Sampler03" allegato a DABOMB MAGAZINE, e nel 2005 su "Dammi un beat" di Mastafive distribuito in edicola, lo stesso anno è ospite del programma "Music & Movie" su Italia Teen Television di SKY TV con Tiso e Daniela Ferolla (Miss Italia 2001) e selezionato per l'omonima compilation distribuita nei negozi.
-
-Nel 2006 partecipa a "Dhiram records mixtape" di El Invikto, unico italiano partecipante oltre a Fabri Fibra. Nel 2007 esce il suo primo album "Prima di dormire", mentre le collaborazioni internazionali continuano tra Italia, Polonia, Ungheria e Colombia.
-
-Nel 2009 il produttore Francese James Digger lo contatta per partecipare al suo album "Babytraxx is James Digger", Strike tira in ballo tutta la crew, "C'est le crew" vede sulla produzione francese gran parte dei Gate Keepaz. Nello stesso anno il singolo prodotto da BBoy Enea "Non mi conosci" viene inserito nella Compilation di Groove Magazine "Training Day".
-
-Nel 2010 viene interamente prodotto dallo spagnolo Bustaphort realizzando l'EP "Disturbi del sonno".
-
-Nel 2011 realizza insieme a Coolkitz un album scritto e registrato in 24 ore "OneDayMaking" e nel 2012 entra nella compilation "4MYPEOPLE vol.1" in allegato a WEGOTFLAVA, Magazine di cui è anche redattore.
-
-Nel 2013 dopo l'uscita dell'EP "Amare non basta mai", DJ Jad (Articolo 31) realizza per Strike gli scratch di "Inmortal" inserita nel disco "Tridream state" omaggio a Nujabes prodotto dal team spagnolo G.SOUL (Bustaphort & Arlan).
-
-Nel 2014 la collaborazione con "il Sarto" continua nel singolo "UPPERGROUND" prodotto proprio da DJ JAD. Lo stesso anno compare nel programma televisivo "UNTI E BISUNTI 2" su D-MAX. Sempre nel 2014 forma insieme a Dragwan il duo "Manifesto" che li porterà ad un'unica pubblicazione, un doppio singolo in Vinile prodotto da Lefty (Leftside) per B.M.records dal titolo "Seriamente/Il tuo obiettivo è il sole".
-
-Nel 2015 compare nel documentario RAI "I GIGANTI" e finisce su Billboard USA con il progetto #HIPHOPISHIPHOP brano internazionale realizzato per l'UNICEF dal koreano San-E a cui prende parte anche la leggenda KRS-One.
-
-Le collaborazioni internazionali proseguono con Mr Phormula nell'album "LLWYBRAU" in Galles, e con Emcee M in Polonia con "Internationall Hip-Hop" a cui prende parte anche Donald D e molti altri artisti da varie parti del Mondo.
-
-Nel 2016 pubblica il doppio singolo "Incisa sulla pietra/Equilibri" 2 brani prodotti da Ice One.
-
-Nel 2017 l'indonesiano Rand Slam lo chiama a partecipare nel suo disco "RIMAJINASI" premiato come miglior album Hip-Hop di quell'anno su Rolling Stone Indonesia.
-
-Nel 2023 a distanza di 10 anni dall'ultima pubblicazione torna a fare dischi insieme a Coolkitz con "Diamanti Grezzi" un disco dalle sonorità Golden Age, accolto molto positivamente dalla critica, nonostante si discosti dal trend musicale del momento, ottiene passaggi importanti in Radio FM in Francia, Inghilterra e Galles, oltre ad alcune piccole realtà in Italia.
-
-Dal 2024 Strike è Dj e Speaker ufficiale della squadra di Calcio CSF CARMAGNOLA QUEEN CAR.
-
-Nel 2025 Strike collabora nuovamente con MR PHORMULA nel brano "Cymru i'r Eidal (Dal Galles all'Italia)" e performa live insieme a lui sul canale S4C del famoso network televisivo della BBC.
-
-Nel 2026 vedrà la luce il nuovo album realizzato insieme a Coolkitz.`;
 
 // Navbar Component
 const Navbar = () => {
@@ -511,11 +480,30 @@ const VideoSection = () => {
 };
 
 // Biography Section
+const BioLanguageSwitch = ({ current, onChange }) => (
+  <div className="flex flex-wrap gap-2 mb-6" data-testid="bio-language-switch">
+    {bioLanguages.map((l) => (
+      <button
+        key={l.code}
+        onClick={() => onChange(l.code)}
+        title={l.label}
+        aria-label={l.label}
+        aria-pressed={current === l.code}
+        className={`p-1 border transition-[border-color,opacity,transform] duration-300 hover:scale-110 ${current === l.code ? "border-[#D4AF37] opacity-100" : "border-white/10 opacity-50 hover:opacity-100"}`}
+        data-testid={`bio-lang-${l.code}`}
+      >
+        <img src={`https://flagcdn.com/w40/${l.flag}.png`} alt={l.label} className="w-8 h-auto block" />
+      </button>
+    ))}
+  </div>
+);
+
 const BioSection = () => {
   const [expanded, setExpanded] = useState(false);
-  const paragraphs = biographyText.split('\n\n');
-  const shortBio = paragraphs.slice(0, 3);
-  const displayBio = expanded ? paragraphs : shortBio;
+  const [lang, setLang] = useState("it");
+  const ui = bioLanguages.find((l) => l.code === lang);
+  const paragraphs = bioTexts[lang].split('\n\n');
+  const displayBio = expanded ? paragraphs : paragraphs.slice(0, 3);
 
   return (
     <section id="bio" className="section" style={{ background: "#0A0A0A" }} data-testid="bio-section">
@@ -528,11 +516,12 @@ const BioSection = () => {
             />
           </div>
           <div className="animate-fadeInUp" style={{ animationDelay: "0.2s" }}>
-            <p className="text-sm tracking-[0.2em] uppercase text-[#D4AF37] mb-4">Biografia</p>
-            <h2 className="section-title mb-8" style={{ marginBottom: "2rem" }}>La Storia</h2>
-            <div className="text-zinc-400 leading-relaxed space-y-4" data-testid="bio-text">
+            <p className="text-sm tracking-[0.2em] uppercase text-[#D4AF37] mb-4">{ui.eyebrow}</p>
+            <h2 className="section-title mb-8" style={{ marginBottom: "2rem" }}>{ui.title}</h2>
+            <BioLanguageSwitch current={lang} onChange={setLang} />
+            <div className="text-zinc-400 leading-relaxed space-y-4" lang={lang} data-testid="bio-text">
               {displayBio.map((paragraph, index) => (
-                <p key={`bio-paragraph-${index}`}>{paragraph}</p>
+                <p key={`bio-${lang}-${index}`}>{paragraph}</p>
               ))}
             </div>
             <button 
@@ -540,7 +529,7 @@ const BioSection = () => {
               className="mt-6 text-sm tracking-widest uppercase text-[#D4AF37] hover:text-[#FCD34D] transition-colors duration-300"
               data-testid="bio-expand-btn"
             >
-              {expanded ? "Mostra meno" : "Leggi tutto"}
+              {expanded ? ui.less : ui.more}
             </button>
           </div>
         </div>
