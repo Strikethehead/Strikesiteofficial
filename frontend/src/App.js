@@ -321,6 +321,32 @@ const getTimeLeft = () => {
   };
 };
 
+const LISTEN_LINKS = [
+  { id: "spotify", label: "Spotify", url: "https://open.spotify.com/intl-it/artist/73z0OCKr558bQfMGcA2kIv" },
+  { id: "apple", label: "Apple Music", url: "https://music.apple.com/it/search?term=Strike%20The%20Head" },
+  { id: "youtube", label: "YouTube", url: "https://www.youtube.com/@striketheheadofficial" },
+];
+
+const ListenButtons = () => (
+  <div className="flex flex-col items-center mb-12" data-testid="poetrix-listen">
+    <p className="text-[#D4AF37] font-heading text-3xl uppercase tracking-wider mb-6" data-testid="countdown-done">Ora disponibile</p>
+    <div className="flex flex-wrap justify-center gap-3 sm:gap-4">
+      {LISTEN_LINKS.map((l) => (
+        <a
+          key={l.id}
+          href={l.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="px-6 py-3 border-2 border-[#D4AF37] text-[#D4AF37] font-bold tracking-wider uppercase text-sm hover:bg-[#D4AF37] hover:text-black transition-colors duration-300"
+          data-testid={`listen-${l.id}`}
+        >
+          Ascolta su {l.label}
+        </a>
+      ))}
+    </div>
+  </div>
+);
+
 const Countdown = () => {
   const [time, setTime] = useState(getTimeLeft);
   useEffect(() => {
@@ -329,7 +355,7 @@ const Countdown = () => {
   }, []);
 
   if (time.done) {
-    return <p className="text-center text-[#D4AF37] font-heading text-3xl uppercase tracking-wider mb-12" data-testid="countdown-done">Ora disponibile</p>;
+    return <ListenButtons />;
   }
 
   return (
