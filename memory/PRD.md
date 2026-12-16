@@ -92,3 +92,4 @@ Sito promozionale per artista Hip-Hop "Strike The Head" con video YouTube in hom
 - New album section: live countdown to 2026-12-18 00:00 Italy time (Countdown component, shows "Ora disponibile" after).
 - Bio: 5-language switch (IT/EN/ES/FR/JA) with flag buttons; texts in src/bioTranslations.js.
 - New album section: physical pre-order block (CD + vinyl images) linking elasticstage.com/onedaylab/releases/poetrix-album.
+- Fix: press-kit button flags now flagcdn images (emoji flags invisible on Windows); mobile wrap fix. Tested iteration_6/7.
