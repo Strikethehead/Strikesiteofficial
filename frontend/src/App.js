@@ -396,13 +396,13 @@ const NewAlbumSection = () => {
             <a 
               href={pressKitUrl}
               download="PRESS_KIT_MULTILANGUAGE.zip"
-              className="inline-flex items-center gap-4 px-8 py-4 bg-[#D4AF37] text-black font-bold tracking-wider uppercase hover:bg-white transition-colors duration-300"
+              className="inline-flex flex-wrap justify-center items-center gap-2 sm:gap-4 max-w-full px-4 sm:px-8 py-4 bg-[#D4AF37] text-black font-bold tracking-wider uppercase hover:bg-white transition-colors duration-300"
               data-testid="press-kit-download"
             >
               {["it", "gb", "es", "fr", "jp"].map((f) => (
-                <img key={f} src={`https://flagcdn.com/w40/${f}.png`} alt={f.toUpperCase()} className="w-7 h-auto shadow-sm" data-testid={`press-kit-flag-${f}`} />
+                <img key={f} src={`https://flagcdn.com/w40/${f}.png`} alt={f.toUpperCase()} className="w-6 sm:w-7 h-auto shadow-sm" data-testid={`press-kit-flag-${f}`} />
               ))}
-              <span className="ml-2">Download Press-Kit</span>
+              <span className="w-full sm:w-auto text-center sm:ml-2">Download Press-Kit</span>
             </a>
           </div>
 

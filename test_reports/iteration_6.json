@@ -1,0 +1,25 @@
+{
+  "summary": "Frontend-only check of the press-kit flag fix plus the listed regressions, at 1920px and 390px. The 5 flagcdn images (it, gb, es, fr, jp) load (naturalWidth 40), are visible and sit inside the gold button at both sizes. No emoji flags remain, the href points to the PRESS_KIT_MULTILANGUAGE.zip file and the 'Download Press-Kit' label is present. Regressions pass. One new mobile layout bug: at 390px the 'Download Press-Kit' label spills past the right edge of the gold button and the screen, so it is cut off and the page scrolls sideways.",
+  "backend_issues": {"critical": [], "minor": []},
+  "frontend_issues": {
+    "ui_bugs": [
+      {"component": "NewAlbumSection press-kit button (mobile 390px)", "issue": "The button is 294px wide but its content is 354px (scrollWidth). The 'Download Press-Kit' span starts at x=308 and is 94px wide, so it ends at about 402px, past the right edge of the button (342px) and of the 390px viewport. The label is cut off ('DOWNLOA / PRESS-KI'), and the page width grows to 402px, which causes horizontal scroll on mobile. Cause: inline-flex with gap-4, px-8, five w-7 flags and no wrapping.", "selector": "[data-testid=press-kit-download]", "priority": "MEDIUM"}
+    ],
+    "integration_issues": [],
+    "design_issues": []
+  },
+  "test_report_links": [],
+  "action_items": [
+    "Make the press-kit button fit at 390px. Options: smaller gap and padding on mobile (e.g. gap-2 sm:gap-4 px-4 sm:px-8), smaller flags on mobile (w-5 sm:w-7), or flex-wrap justify-center / flags on their own row above the label. Then check that document.documentElement.scrollWidth is 390 or less at a 390px viewport."
+  ],
+  "critical_code_review_comments": [
+    "The flag images depend on the external CDN flagcdn.com. Consider bundling local copies so the flags still show if the CDN is down.",
+    "The flag alt texts (IT/GB/...) are read out as part of the link's accessible name. Since the flags are decorative, alt='' would be cleaner."
+  ],
+  "updated_files": [],
+  "success_rate": {"backend": "N/A", "frontend": "95%"},
+  "seed_data_creation": "none",
+  "retest_needed": false,
+  "should_main_agent_self_test": true,
+  "context_for_next_testing_agent": "Verified at 1920px and 390px: the 5 press-kit-flag-* images load (naturalWidth 40) and sit inside the button. Video: the poetrix-preview-video div holds a 9:16 YouTube iframe. Countdown shows days, hours, minutes and seconds. Cover image naturalWidth 2000, CD 1004, vinyl 988. The pre-order href is correct. The Bio switch it/en/es/fr/ja changes bio-text. The only open item is the label overflowing the press-kit button on mobile."
+}
