@@ -407,6 +407,34 @@ const NewAlbumSection = () => {
               <span className="ml-2">Download Press-Kit</span>
             </a>
           </div>
+
+          {/* Physical pre-order */}
+          <a
+            href="https://elasticstage.com/onedaylab/releases/poetrix-album"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group mt-16 flex flex-col items-center"
+            data-testid="preorder-physical-link"
+          >
+            <div className="flex justify-center items-center gap-4 sm:gap-10 mb-8">
+              <img
+                src="https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/1b78ba327368b9f3_Output%20dell%27analisi%202.png"
+                alt="POETRIX - CD"
+                className="w-32 sm:w-60 h-auto drop-shadow-2xl transition-transform duration-500 group-hover:-rotate-3 group-hover:scale-105"
+                data-testid="preorder-cd-image"
+              />
+              <img
+                src="https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/dea41815fa562c8b_Output%20dell%27analisi%201.png"
+                alt="POETRIX - Vinile"
+                className="w-32 sm:w-60 h-auto drop-shadow-2xl transition-transform duration-500 group-hover:rotate-3 group-hover:scale-105"
+                data-testid="preorder-vinyl-image"
+              />
+            </div>
+            <span className="inline-flex flex-col sm:flex-row items-center gap-1 sm:gap-3 px-8 py-4 border-2 border-[#D4AF37] text-[#D4AF37] font-bold tracking-wider uppercase text-center transition-colors duration-300 group-hover:bg-[#D4AF37] group-hover:text-black" data-testid="preorder-physical-btn">
+              <span>Pre-ordina ora</span>
+              <span className="text-sm font-normal">in formato fisico CD e Vinile</span>
+            </span>
+          </a>
         </div>
       </div>
     </section>
