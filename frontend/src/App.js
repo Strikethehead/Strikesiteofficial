@@ -379,19 +379,6 @@ const NewAlbumSection = () => {
   return (
     <section id="new-album" className="section py-20" style={{ background: "linear-gradient(180deg, #0A0A0A 0%, #1a1a1a 50%, #0A0A0A 100%)" }} data-testid="new-album-section">
       <div className="container">
-        <div className="w-full max-w-[360px] mx-auto mb-16 animate-fadeInUp" data-testid="poetrix-preview-video">
-          <div className="relative w-full aspect-[9/16] border border-[#D4AF37]/30 overflow-hidden">
-            <iframe
-              className="absolute inset-0 w-full h-full"
-              src="https://www.youtube.com/embed/396-F9M8JFk?rel=0&modestbranding=1"
-              title="POETRIX - il nuovo album di CoolKitz & Strike The Head"
-              frameBorder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowFullScreen
-            />
-          </div>
-        </div>
-
         <Countdown />
 
         <div className="text-center mb-8">

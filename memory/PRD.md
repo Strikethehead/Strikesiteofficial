@@ -94,3 +94,4 @@ Sito promozionale per artista Hip-Hop "Strike The Head" con video YouTube in hom
 - New album section: physical pre-order block (CD + vinyl images) linking elasticstage.com/onedaylab/releases/poetrix-album.
 - Fix: press-kit button flags now flagcdn images (emoji flags invisible on Windows); mobile wrap fix. Tested iteration_6/7.
 - POETRIX video changed to Short 396-F9M8JFk. After release (18/12 00:00 IT) countdown becomes "Ora disponibile" + listen buttons (LISTEN_LINKS in App.js; currently artist pages/Apple search until album links provided).
+- Removed POETRIX Short video above countdown (user request).
