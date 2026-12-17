@@ -308,19 +308,6 @@ const HeroSection = () => {
 };
 
 // New Album Section - POETRIX
-const RELEASE_DATE = new Date("2026-12-18T00:00:00+01:00").getTime();
-
-const getTimeLeft = () => {
-  const diff = Math.max(0, RELEASE_DATE - Date.now());
-  return {
-    giorni: Math.floor(diff / 86400000),
-    ore: Math.floor(diff / 3600000) % 24,
-    minuti: Math.floor(diff / 60000) % 60,
-    secondi: Math.floor(diff / 1000) % 60,
-    done: diff === 0,
-  };
-};
-
 const LISTEN_LINKS = [
   { id: "spotify", label: "Spotify", url: "https://open.spotify.com/intl-it/artist/73z0OCKr558bQfMGcA2kIv" },
   { id: "apple", label: "Apple Music", url: "https://music.apple.com/it/search?term=Strike%20The%20Head" },
@@ -328,8 +315,7 @@ const LISTEN_LINKS = [
 ];
 
 const ListenButtons = () => (
-  <div className="flex flex-col items-center mb-12" data-testid="poetrix-listen">
-    <p className="text-[#D4AF37] font-heading text-3xl uppercase tracking-wider mb-6" data-testid="countdown-done">Ora disponibile</p>
+  <div className="flex flex-col items-center mt-12" data-testid="poetrix-listen">
     <div className="flex flex-wrap justify-center gap-3 sm:gap-4">
       {LISTEN_LINKS.map((l) => (
         <a
@@ -347,31 +333,6 @@ const ListenButtons = () => (
   </div>
 );
 
-const Countdown = () => {
-  const [time, setTime] = useState(getTimeLeft);
-  useEffect(() => {
-    const t = setInterval(() => setTime(getTimeLeft()), 1000);
-    return () => clearInterval(t);
-  }, []);
-
-  if (time.done) {
-    return <ListenButtons />;
-  }
-
-  return (
-    <div className="flex justify-center gap-3 sm:gap-6 mb-12" data-testid="poetrix-countdown">
-      {["giorni", "ore", "minuti", "secondi"].map((unit) => (
-        <div key={unit} className="w-16 sm:w-24 py-3 sm:py-4 border border-[#D4AF37]/30 bg-black/40 text-center">
-          <span className="block font-heading text-3xl sm:text-5xl text-[#D4AF37] tabular-nums" data-testid={`countdown-${unit}`}>
-            {String(time[unit]).padStart(2, "0")}
-          </span>
-          <span className="block text-[10px] sm:text-xs tracking-[0.2em] uppercase text-zinc-500 mt-1">{unit}</span>
-        </div>
-      ))}
-    </div>
-  );
-};
-
 const NewAlbumSection = () => {
   const albumCover = "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/5a5e656156876c59_COVER_ALBUM.webp";
   const pressKitUrl = "https://customer-assets-4nw71qhi.emergentagent.net/job_fe33a626-ca8c-49fb-b337-f6c7f76dd4b2/artifacts/ce936af3a909d9c8_PRESS_KIT_MULTILANGUAGE.zip";
@@ -379,11 +340,9 @@ const NewAlbumSection = () => {
   return (
     <section id="new-album" className="section py-20" style={{ background: "linear-gradient(180deg, #0A0A0A 0%, #1a1a1a 50%, #0A0A0A 100%)" }} data-testid="new-album-section">
       <div className="container">
-        <Countdown />
-
         <div className="text-center mb-8">
           <p className="text-[#D4AF37] text-sm tracking-[0.3em] uppercase mb-2 animate-fadeInUp">Nuovo Album</p>
-          <h2 className="font-heading text-4xl md:text-5xl uppercase tracking-wider animate-fadeInUp">In Uscita Il 18 Dicembre</h2>
+          <h2 className="font-heading text-4xl md:text-5xl uppercase tracking-wider animate-fadeInUp">Fuori Ora</h2>
         </div>
         
         <div className="flex flex-col items-center">
@@ -446,6 +405,8 @@ const NewAlbumSection = () => {
               <span className="text-sm font-normal">in formato fisico CD e Vinile</span>
             </span>
           </a>
+
+          <ListenButtons />
         </div>
       </div>
     </section>
