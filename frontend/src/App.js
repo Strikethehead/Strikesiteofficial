@@ -26,7 +26,7 @@ const livePhotos = [
 // Artist Data
 const artistName = "STRIKE THE HEAD";
 const artistTagline = "HIP-HOP HEAD DAL 1998";
-const videoId = "4cwdmZ2DHP0";
+const videoId = "ftfJNJorULQ";
 
 const socialInstagram = "https://www.instagram.com/strikethehead/";
 const socialYoutube = "https://www.youtube.com/@striketheheadofficial";
@@ -454,8 +454,8 @@ const NewAlbumSection = () => {
 
 // Video Section
 const allVideos = [
-  { id: "4cwdmZ2DHP0", title: "Video Principale" },
-  { id: "OWIu6YI6PKc", title: "SOLO PER QUESTO" },
+  { id: "ftfJNJorULQ", title: "Video Principale" },
+  { id: "4cwdmZ2DHP0", title: "Mille Vite" },
   { id: "Oqrs_e60Bv4", title: "Come Sun Tzu" },
   { id: "8NTZ1YgvJkA", title: "Mr Phormula" }
 ];
