@@ -309,9 +309,9 @@ const HeroSection = () => {
 
 // New Album Section - POETRIX
 const LISTEN_LINKS = [
-  { id: "spotify", label: "Spotify", url: "https://open.spotify.com/intl-it/artist/73z0OCKr558bQfMGcA2kIv" },
-  { id: "apple", label: "Apple Music", url: "https://music.apple.com/it/search?term=Strike%20The%20Head" },
-  { id: "youtube", label: "YouTube", url: "https://www.youtube.com/@striketheheadofficial" },
+  { id: "spotify", label: "Spotify", icon: "spotify/1DB954", url: "https://open.spotify.com/intl-it/artist/73z0OCKr558bQfMGcA2kIv" },
+  { id: "apple", label: "iTunes", icon: "itunes/FB5BC5", url: "https://music.apple.com/it/search?term=Strike%20The%20Head" },
+  { id: "youtube", label: "YouTube", icon: "youtube/FF0000", url: "https://www.youtube.com/@striketheheadofficial" },
 ];
 
 const ListenButtons = () => (
@@ -323,10 +323,12 @@ const ListenButtons = () => (
           href={l.url}
           target="_blank"
           rel="noopener noreferrer"
-          className="px-6 py-3 border-2 border-[#D4AF37] text-[#D4AF37] font-bold tracking-wider uppercase text-sm hover:bg-[#D4AF37] hover:text-black transition-colors duration-300"
+          aria-label={`Ascolta su ${l.label}`}
+          className="inline-flex items-center gap-3 px-6 py-3 border-2 border-[#D4AF37] text-[#D4AF37] font-bold tracking-wider uppercase text-sm hover:bg-white/10 transition-colors duration-300"
           data-testid={`listen-${l.id}`}
         >
-          Ascolta su {l.label}
+          <img src={`https://cdn.simpleicons.org/${l.icon}`} alt="" className="w-6 h-6" data-testid={`listen-${l.id}-logo`} />
+          {l.label}
         </a>
       ))}
     </div>

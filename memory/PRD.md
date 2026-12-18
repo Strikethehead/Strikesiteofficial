@@ -97,3 +97,4 @@ Sito promozionale per artista Hip-Hop "Strike The Head" con video YouTube in hom
 - Removed POETRIX Short video above countdown (user request).
 - Video: main = POETRIX official video ftfJNJorULQ; Altri Video = Mille Vite, Come Sun Tzu, Mr Phormula (SOLO PER QUESTO live removed).
 - POETRIX released: heading "FUORI ORA", countdown removed, listen buttons (Spotify/Apple/YouTube) below pre-order. LISTEN_LINKS still artist pages until album links provided.
+- Listen buttons: brand logos (simpleicons CDN) Spotify / iTunes / YouTube replace "Ascolta su" text.
