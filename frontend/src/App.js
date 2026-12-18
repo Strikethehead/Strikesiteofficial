@@ -311,7 +311,7 @@ const HeroSection = () => {
 const LISTEN_LINKS = [
   { id: "spotify", label: "Spotify", icon: "spotify/1DB954", url: "https://open.spotify.com/intl-it/artist/73z0OCKr558bQfMGcA2kIv" },
   { id: "apple", label: "Apple Music", icon: "applemusic/FA243C", url: "https://music.apple.com/it/album/poetrix/6844639014" },
-  { id: "youtube", label: "YouTube", icon: "youtube/FF0000", url: "https://www.youtube.com/watch?v=SWIwiHHcnKA" },
+  { id: "youtube", label: "YouTube", icon: "youtube/FF0000", url: `https://www.youtube.com/playlist?list=${(process.env.REACT_APP_POETRIX_YT_PLAYLIST.match(/list=([^&\s]+)/) || [])[1] || process.env.REACT_APP_POETRIX_YT_PLAYLIST}` },
 ];
 
 const ListenButtons = () => (
