@@ -100,3 +100,4 @@ Sito promozionale per artista Hip-Hop "Strike The Head" con video YouTube in hom
 - Listen buttons: brand logos (simpleicons CDN) Spotify / iTunes / YouTube replace "Ascolta su" text.
 - Listen links: Apple Music album 6844639014, YouTube SWIwiHHcnKA (Coolkitz Topic). Spotify still artist page.
 - YouTube listen button -> POETRIX playlist, ID from REACT_APP_POETRIX_YT_PLAYLIST (frontend env, set via secure card because chat masks list= IDs). Must be present at production build.
+- Spotify listen button -> POETRIX album 5nIQklz6GK9AhTviRDI7cQ.
