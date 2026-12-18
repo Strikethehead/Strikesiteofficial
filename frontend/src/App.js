@@ -310,8 +310,8 @@ const HeroSection = () => {
 // New Album Section - POETRIX
 const LISTEN_LINKS = [
   { id: "spotify", label: "Spotify", icon: "spotify/1DB954", url: "https://open.spotify.com/intl-it/artist/73z0OCKr558bQfMGcA2kIv" },
-  { id: "apple", label: "iTunes", icon: "itunes/FB5BC5", url: "https://music.apple.com/it/search?term=Strike%20The%20Head" },
-  { id: "youtube", label: "YouTube", icon: "youtube/FF0000", url: "https://www.youtube.com/@striketheheadofficial" },
+  { id: "apple", label: "Apple Music", icon: "applemusic/FA243C", url: "https://music.apple.com/it/album/poetrix/6844639014" },
+  { id: "youtube", label: "YouTube", icon: "youtube/FF0000", url: "https://www.youtube.com/watch?v=SWIwiHHcnKA" },
 ];
 
 const ListenButtons = () => (
